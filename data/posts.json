@@ -1,6 +1,76 @@
 {
-  "generated_at": 1796004966,
+  "generated_at": 1796041734,
   "items": [
+    {
+      "id": "2714b172faddbfc35e4c7269eb75b08fc29c3cf1",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+      "link": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+      "summary": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors. \"The platform and related projects have been permanently removed from open source communities such as GitHub,\" ThreatBook said in a",
+      "published": "2026-11-30 12:04:14",
+      "timestamp": 1796040254
+    },
+    {
+      "id": "fe538d3b71a3f80a9f0ec3f24a45a5a1bb5586b0",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Com group leader gets 14.5 years for blackmailing young girls",
+      "link": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
+      "summary": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of young girls. [...]",
+      "published": "2026-11-30 11:24:10",
+      "timestamp": 1796037850
+    },
+    {
+      "id": "6ddef2133fcc54fc7d3b910dc3bf5c15fd3134c6",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+      "link": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+      "summary": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload. In local testing, the registry's maintainers chained the flaw with a memory corruption bug in Ruby's regexp compiler and reached remote code execution, they said in an",
+      "published": "2026-11-30 10:43:14",
+      "timestamp": 1796035394
+    },
+    {
+      "id": "875404c101de1ef6ffb0cff0e6c86216ac825328",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "RuneScape dev discloses breach, warns players to change passwords",
+      "link": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+      "summary": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]",
+      "published": "2026-11-30 10:10:14",
+      "timestamp": 1796033414
+    },
+    {
+      "id": "08fd4c4d8f8f6a556385b2e53fd4bf9a273f3535",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "easyDNS data breach exposes customer personal info, AWS keys",
+      "link": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+      "summary": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
+      "published": "2026-11-30 08:53:56",
+      "timestamp": 1796028836
+    },
+    {
+      "id": "73256e740a830b1239da31ba58f2924c3d838b1a",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+      "link": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+      "summary": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (\u6559\u7236\u79d1\u6280) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms. The findings, detailed by CloudSEK after discovering an exposed folder containing development files, detail a commercial malware offering for remote",
+      "published": "2026-11-30 08:51:11",
+      "timestamp": 1796028671
+    },
+    {
+      "id": "40701fa8cf7a0fbc873c30c99491eeadf5872345",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+      "link": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+      "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.1 out of 10.0. \"An Erlang/OTP TLS client configured with full server authentication completes a",
+      "published": "2026-11-30 05:46:07",
+      "timestamp": 1796017567
+    },
     {
       "id": "67c7a723688c937f2b6339e434ef20fb3858bf3d",
       "source": "Microsoft Security Blog",
@@ -182,16 +252,6 @@
       "timestamp": 1795774215
     },
     {
-      "id": "4c648e0fd2c4d435ddfe847e93c03e8c8176b966",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "SAP confirms security incident after suspicious GitHub activity",
-      "link": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
-      "summary": "SAP has confirmed to BleepingComputer that it took urgent action to protect its customers after detecting suspicious activity in its IT environment. [...]",
-      "published": "2026-11-27 09:56:36",
-      "timestamp": 1795773396
-    },
-    {
       "id": "e456bd35c6e4987c74de814309db2c4c37d68d82",
       "source": "The Hacker News",
       "source_category": "General",
@@ -200,26 +260,6 @@
       "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website. \"Evidence indicates that malicious files were generated not only when users downloaded the programs directly from the official download page but also during the update process of previously installed",
       "published": "2026-11-27 09:29:30",
       "timestamp": 1795771770
-    },
-    {
-      "id": "8f97996bc469d9f86dfb3a290376959c36d95cfe",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Microsoft pushes emergency hotpatch to fix Windows Server crashes",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/",
-      "summary": "Microsoft has released an emergency hotpatch update to address Windows Server 2025 crashes triggered after installing this month's security hotpatch update (KB5131077). [...]",
-      "published": "2026-11-27 09:08:16",
-      "timestamp": 1795770496
-    },
-    {
-      "id": "5dd66303d3fec331ae083972e29ad9ef2bd007b6",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
-      "link": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/",
-      "summary": "\u200bA 12-year-old critical vulnerability in the Linux kernel's Network File System (NFS) server, tracked as CVE-2026-99362, allows remote attackers to gain root privileges. [...]",
-      "published": "2026-11-27 08:06:58",
-      "timestamp": 1795766818
     },
     {
       "id": "9e4163c45ff64cfe20b01db6b1739138224001ca",
@@ -692,26 +732,6 @@
       "timestamp": 1795258997
     },
     {
-      "id": "5b9b1c2f1ae97d40b3d8e564dacc09570a3ca921",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Signal Blocks AI Agents From Reading Private Chats via Screenshots on Android and iOS",
-      "link": "https://thehackernews.com/2026/11/signal-blocks-ai-agents-from-reading.html",
-      "summary": "Signal has announced that it will restrict screenshots by default to stop artificial intelligence (AI) agents from reading private chats on Android and iOS devices, but conceded that the protection is \"incomplete.\" The feature applies to agentic systems built into iOS 27 and on Android versions where the encrypted messaging platform can detect an AI assistant attempting to read the Signal",
-      "published": "2026-11-21 08:49:20",
-      "timestamp": 1795250960
-    },
-    {
-      "id": "1f40e26b707ed7f52fb37155af34811072acb7ec",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Hackers Exploit Critical VMware, Cisco, and Apache Flaws as Espionage Attacks Emerge",
-      "link": "https://thehackernews.com/2026/11/hackers-exploit-critical-vmware-cisco.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added four flaws impacting Apache Roller, Cisco Expressway, SAP NetWeaver, and Broadcom VMware vCenter to its Known Exploited Vulnerabilities (KEV), citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-129448 (CVSS score: 9.8) - A deserialization of untrusted data vulnerability in",
-      "published": "2026-11-21 08:49:13",
-      "timestamp": 1795250953
-    },
-    {
       "id": "07e1347537203597a905fb349a6d17c8315f5775",
       "source": "Krebs on Security",
       "source_category": "General",
@@ -722,16 +742,6 @@
       "timestamp": 1795221399
     },
     {
-      "id": "dc00b3e6064b6c0b33097eff0ef1f205a55ca984",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "WhatsApp Patches 3 Security Flaws, Including Android Bug Suspected of Use in Scams",
-      "link": "https://thehackernews.com/2026/11/whatsapp-patches-3-security-flaws.html",
-      "summary": "Meta-owned WhatsApp has addressed security vulnerabilities, including one impacting its Android app that it suspects may have been exploited in connection with scam messages. The vulnerability, tracked as CVE-2026-23871 (CVSS score: 3.5), has been described as a case of incomplete validation of external ad-reply URLs in WhatsApp for Android and WhatsApp Business for Android before 2.26.17.4.",
-      "published": "2026-11-20 17:57:20",
-      "timestamp": 1795197440
-    },
-    {
       "id": "c61cb398d2fcc9f9fa5f6236a5892c6be0400853",
       "source": "Microsoft Security Blog",
       "source_category": "Blue Team",
@@ -740,16 +750,6 @@
       "summary": "We're honored that Microsoft has once again been recognized as a Leader in the 2026 Gartner\u00ae Magic Quadrant\u2122 for Security Information and Event Management (SIEM). The post Microsoft named a Leader in the 2026 Gartner\u00ae Magic Quadrant\u2122 for SIEM appeared first on Microsoft Security Blog.",
       "published": "2026-11-20 17:00:00",
       "timestamp": 1795194000
-    },
-    {
-      "id": "4fb4c7ae653074c23bec5326269e5905e570016d",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Bazuka Android Malware Uses Fake Screen Overlays to Hide Credential Theft and Device Control",
-      "link": "https://thehackernews.com/2026/11/bazuka-android-malware-uses-fake-screen.html",
-      "summary": "Cybersecurity researchers have disclosed details of a previously unknown Android malware framework called Bazuka that offers large language model (LLM) integration for victim management and control at scale. Dutch mobile security company ThreatFabric said it discovered the threat in late October 2026 during an investigation into an NFC-relay banking Trojan. \"Bazuka is a full malware framework,",
-      "published": "2026-11-20 16:58:16",
-      "timestamp": 1795193896
     },
     {
       "id": "9e10175331f3342a8707a6672057eac96ad4bac0",
