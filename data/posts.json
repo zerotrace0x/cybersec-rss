@@ -1,6 +1,126 @@
 {
-  "generated_at": 1796355497,
+  "generated_at": 1796393206,
   "items": [
+    {
+      "id": "756c40557f2643323b9c8f9f3bfb763b91386c82",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "OpenEMR healthcare software bugs exploited for credential theft",
+      "link": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+      "summary": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
+      "published": "2026-12-04 13:05:24",
+      "timestamp": 1796389524
+    },
+    {
+      "id": "a72b0359a0d0a1fec95d5de6381dc90f0a97fb62",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+      "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+      "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed. Operation ShadowCloud is the moniker assigned to a cyber attack cluster that has targeted government sectors in Asia and Africa using backdoors",
+      "published": "2026-12-04 12:02:04",
+      "timestamp": 1796385724
+    },
+    {
+      "id": "4bd31edbcdd12897b0520ba245872ac2a74f0bc5",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+      "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+      "summary": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company says it will stop sending prompts like these. It described the responses on Wednesday as a security countermeasure against suspected automated abuse. Its",
+      "published": "2026-12-04 11:36:14",
+      "timestamp": 1796384174
+    },
+    {
+      "id": "48ecf6b13bf6bb72387bfedd68ddeb7e0718efcc",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+      "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+      "summary": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down. The opposite happened. Researchers tracking the framework counted every publicly exposed ARTEX console in Validin crawl",
+      "published": "2026-12-04 11:01:47",
+      "timestamp": 1796382107
+    },
+    {
+      "id": "cb1a3bf94dcc459c754e8107dd8e1e4e92a5c094",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Hackers now exploiting critical Veeam flaws patched in August",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+      "summary": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
+      "published": "2026-12-04 10:50:25",
+      "timestamp": 1796381425
+    },
+    {
+      "id": "d0e8a941eec569f68dbd226f8b433e86ca402339",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a",
+      "published": "2026-12-04 09:56:39",
+      "timestamp": 1796378199
+    },
+    {
+      "id": "1ece9a86070c41d132d29bf1dd8e3466463cd10b",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+      "link": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+      "summary": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions. [...]",
+      "published": "2026-12-04 09:44:22",
+      "timestamp": 1796377462
+    },
+    {
+      "id": "7c29d5c445556e59345ce4ecb73493dd7a6b2b29",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Woolworths discloses data breach affecting up to 14 million Australians",
+      "link": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+      "summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]",
+      "published": "2026-12-04 08:38:40",
+      "timestamp": 1796373520
+    },
+    {
+      "id": "4a97052a832a3ba42e364d0cd641df78d185efa1",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+      "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+      "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
+      "published": "2026-12-04 07:37:14",
+      "timestamp": 1796369834
+    },
+    {
+      "id": "fa686f1e41f095f3127d9346a78637baf0586d96",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+      "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+      "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique is one of nine vulnerabilities detailed in the report, five of which it lists as having no public fix. Zimbra released version 10.1.22 the same day, but the",
+      "published": "2026-12-04 07:26:58",
+      "timestamp": 1796369218
+    },
+    {
+      "id": "6da307978ebef253590a40fd76117c585be5572f",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+      "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+      "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme. As part of the National Cyber Action Plan due to be announced later this month, hospitals, councils, and schools will be banned from paying ransoms",
+      "published": "2026-12-04 07:08:57",
+      "timestamp": 1796368137
+    },
+    {
+      "id": "f5c96d2151d74f26f7f8139088c94a0363af663a",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+      "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, CVE-2026-87887 (CVSS score: 7.5), has been",
+      "published": "2026-12-04 04:19:14",
+      "timestamp": 1796357954
+    },
     {
       "id": "b664513fc79a9ff18088b62c5fc2399a9a459d94",
       "source": "BleepingComputer",
@@ -212,16 +332,6 @@
       "timestamp": 1796290425
     },
     {
-      "id": "7d79cec45fd636b715f84b1b5648a4640c3fb276",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
-      "link": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
-      "summary": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]",
-      "published": "2026-12-03 09:08:34",
-      "timestamp": 1796288914
-    },
-    {
       "id": "5ae8f9a810c725a7fe4e9dc55c71676cb8a25f9e",
       "source": "The Hacker News",
       "source_category": "General",
@@ -230,16 +340,6 @@
       "summary": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with an aim to harvest cloud and AI-service credentials. \"In attempting to breach our systems, the malicious agent rotated through disposable accounts and proxies,",
       "published": "2026-12-03 08:56:46",
       "timestamp": 1796288206
-    },
-    {
-      "id": "62c3e2edbd806661a5ac382507f37c0725f741b4",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
-      "summary": "Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. [...]",
-      "published": "2026-12-03 07:25:58",
-      "timestamp": 1796282758
     },
     {
       "id": "6bc9975049bc917b312da4ccfb6133c17f5823fe",
@@ -280,36 +380,6 @@
       "summary": "Microsoft investigates tampered Q-Dir and DesktopOK installers that deployed Python-based backdoors, enabling persistent remote access to Windows devices. The post Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor appeared first on Microsoft Security Blog.",
       "published": "2026-12-03 02:34:26",
       "timestamp": 1796265266
-    },
-    {
-      "id": "76366faf7fd7d02207d383e1e61edc13a25e1c24",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
-      "link": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
-      "summary": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]",
-      "published": "2026-12-02 22:32:39",
-      "timestamp": 1796250759
-    },
-    {
-      "id": "a9b916ab682edd022d32bc521816df035f320513",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
-      "link": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
-      "summary": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]",
-      "published": "2026-12-02 21:06:22",
-      "timestamp": 1796245582
-    },
-    {
-      "id": "852cf8582cbc77ac89b3876647c2cbdf66b12403",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "New TZRat Android malware silently livestreams victims\u2019 screens",
-      "link": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
-      "summary": "A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar. [...]",
-      "published": "2026-12-02 20:57:23",
-      "timestamp": 1796245043
     },
     {
       "id": "66dd6b5e8ddd2417674414a7c5f4a2a9ad93c0e7",
@@ -680,76 +750,6 @@
       "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-120705 OSGeo GeoServer XML Injection Vulnerability CVE-2026-129243 OSGeo GeoServer Incorrect Authorization Vulnerability CVE-2026-136716 Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterpris",
       "published": "2026-11-27 12:00:00",
       "timestamp": 1795780800
-    },
-    {
-      "id": "8885f5b8ad8d245030727ce7a01350c748323ced",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-      "link": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-      "summary": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT. The intrusion, according to eSentire, begins with a redirection to a bogus site for a sniping tool (\"snipp.codes-team[.]com\"), from where a Microsoft-signed installer called \"Snipping-Tool.exe\" is",
-      "published": "2026-11-27 11:49:34",
-      "timestamp": 1795780174
-    },
-    {
-      "id": "34a89792486dedd51734c71e9a5db279a72162b2",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
-      "link": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
-      "summary": "Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in a room and tells almost no one what is actually happening across the environment that week. Someone pulls them together the week before, cleans them up, and presents a picture of a program that is,",
-      "published": "2026-11-27 10:32:18",
-      "timestamp": 1795775538
-    },
-    {
-      "id": "e456bd35c6e4987c74de814309db2c4c37d68d82",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-      "link": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-      "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website. \"Evidence indicates that malicious files were generated not only when users downloaded the programs directly from the official download page but also during the update process of previously installed",
-      "published": "2026-11-27 09:29:30",
-      "timestamp": 1795771770
-    },
-    {
-      "id": "9e4163c45ff64cfe20b01db6b1739138224001ca",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
-      "link": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
-      "summary": "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yesterday. Three of the attacks targeted critical infrastructure operators, and two of those succeeded, with no major disruptions reported. The victims have not been named, and it is not known who is",
-      "published": "2026-11-27 06:04:20",
-      "timestamp": 1795759460
-    },
-    {
-      "id": "12f2ffa1042c8c03f7916e5db979e2f34a1f9fe0",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-      "link": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
-      "summary": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution. The proof-of-concept (PoC) exploit, which has yet to be assigned a CVE identifier, has been tracked as 4HTTP2SHELL and 4HTTP2ROOT. \"I found a path from a fresh, unauthenticated HTTP session to command execution as the Cacti server",
-      "published": "2026-11-27 05:48:20",
-      "timestamp": 1795758500
-    },
-    {
-      "id": "3f3e1f8f90e4711e1d2e3b0e74b544255470561a",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
-      "link": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
-      "summary": "A website can look perfectly fine to the person running it. Log out, visit the same page, and things might look different. Something similar is happening with browser extensions, where even the way you find and install one can change what it does. Checking whether software works as expected only tells you so much. Then there\u2019s the question of who gets to use what. Stolen logins are opening",
-      "published": "2026-11-26 19:39:57",
-      "timestamp": 1795721997
-    },
-    {
-      "id": "7a31c79d42b402185069df6450adb77467972fd7",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
-      "link": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
-      "summary": "The threat actors behind the PolinRider campaign have compromised over 7,600 GitHub repositories, in some cases planting a Python loader capable of delivering next-stage payloads, as evidence emerges that the activity may have started as far back as February 2025. \"These are real developers, not throwaway accounts,\" Apiiro researcher Shmulik Cohen said. \"6,541 of the 7,609 repos (86%) belong",
-      "published": "2026-11-26 15:13:41",
-      "timestamp": 1795706021
     },
     {
       "id": "1749767c0a8464ee4a9bc984e101130adccf23ae",
