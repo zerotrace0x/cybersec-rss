@@ -1,6 +1,56 @@
 {
-  "generated_at": 1796482014,
+  "generated_at": 1796508158,
   "items": [
+    {
+      "id": "63b57efccd5db6219ee72883ec2d09f02be26972",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Mixpanel discloses new security breach impacting customers",
+      "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+      "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+      "published": "2026-12-05 20:33:30",
+      "timestamp": 1796502810
+    },
+    {
+      "id": "18a9f1a0f13259bc506c7c1192bf3b9202e67872",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+      "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+      "published": "2026-12-05 19:29:11",
+      "timestamp": 1796498951
+    },
+    {
+      "id": "3ef74237cdd9853589d051fd602de6a902605ae4",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. \"The weaknesses are in the underlying mathematics and have always existed,\" the companies said. According to",
+      "published": "2026-12-05 18:12:30",
+      "timestamp": 1796494350
+    },
+    {
+      "id": "08778d9e31d21154cce4bb23f4b90e56a00c5c09",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.",
+      "published": "2026-12-05 17:28:53",
+      "timestamp": 1796491733
+    },
+    {
+      "id": "ef751487c4fc1e0f65bfe9638b5878860ea8d5bb",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "GL.iNet admits using reverse shells on routers during breach response",
+      "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+      "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
+      "published": "2026-12-05 15:05:15",
+      "timestamp": 1796483115
+    },
     {
       "id": "c0a6c750c53b5f92bf5991510be7925b70e054c3",
       "source": "BleepingComputer",
@@ -250,36 +300,6 @@
       "summary": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
       "published": "2026-12-04 01:08:48",
       "timestamp": 1796346528
-    },
-    {
-      "id": "87d9254d11822f5416312155d8be8f0aa994e1a0",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
-      "link": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
-      "summary": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]",
-      "published": "2026-12-03 22:14:03",
-      "timestamp": 1796336043
-    },
-    {
-      "id": "58d493c5905a81980cdd6ac9a0a85e9a9744bbb5",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "American Bar Association battles AI-powered cyberattack",
-      "link": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
-      "summary": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
-      "published": "2026-12-03 21:39:06",
-      "timestamp": 1796333946
-    },
-    {
-      "id": "6565c0209245ba13e352c98dc73a9f04776b3406",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Critical vBulletin flaw lets attackers run commands without logging in",
-      "link": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
-      "summary": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]",
-      "published": "2026-12-03 21:04:26",
-      "timestamp": 1796331866
     },
     {
       "id": "8bba7cc87d378ae56621683b2b54ee57ed467ed8",
@@ -700,26 +720,6 @@
       "summary": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems. Some of this week's security holes have been around for years. Others survived previous fixes. Criminals are selling access to corporate",
       "published": "2026-11-30 15:16:38",
       "timestamp": 1796051798
-    },
-    {
-      "id": "4041f2bf701ff0e7c6c16f62393423cb900ea87f",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
-      "link": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
-      "summary": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login. The maintainers disclosed the flaw late last week, and fixed releases 4.4.1 and 4.3.8 have been available since November 16. The flaw is tracked as GHSA-cfvg-5q96-8mhm, with a",
-      "published": "2026-11-30 12:23:02",
-      "timestamp": 1796041382
-    },
-    {
-      "id": "2714b172faddbfc35e4c7269eb75b08fc29c3cf1",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
-      "link": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
-      "summary": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors. \"The platform and related projects have been permanently removed from open source communities such as GitHub,\" ThreatBook said in a",
-      "published": "2026-11-30 12:04:14",
-      "timestamp": 1796040254
     },
     {
       "id": "d396cad844bb92f77d18c9e48bf3b955ba6130ec",
