@@ -1,6 +1,66 @@
 {
-  "generated_at": 1796665222,
+  "generated_at": 1796708971,
   "items": [
+    {
+      "id": "05aa5c2316fb1af8d954826739ecdb158831e449",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "AARP takes systems offline over AI-related security concerns",
+      "link": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+      "summary": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]",
+      "published": "2026-12-08 01:25:53",
+      "timestamp": 1796693153
+    },
+    {
+      "id": "c15cbbc308f7f6faa4fe03800e6b8b68529bc327",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+      "summary": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
+      "published": "2026-12-07 22:32:02",
+      "timestamp": 1796682722
+    },
+    {
+      "id": "7c1906f06e1d41e4c7a307f00f3bcecf294773b1",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+      "summary": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
+      "published": "2026-12-07 22:15:18",
+      "timestamp": 1796681718
+    },
+    {
+      "id": "f9c8515c3bbac51c0e1f97c35866b3a22ebdfd80",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "LG Energy Solution cyberattack disrupts global production",
+      "link": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+      "summary": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]",
+      "published": "2026-12-07 20:30:40",
+      "timestamp": 1796675440
+    },
+    {
+      "id": "ed2185d1d1b08a93fe76757979d7821ee18a8ed4",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "HashiCorp GitHub breach exposes keys used to publish software",
+      "link": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+      "summary": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]",
+      "published": "2026-12-07 18:25:28",
+      "timestamp": 1796667928
+    },
+    {
+      "id": "d8037d1dbc9e2d51ec959df1bd34594dd158a5fa",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+      "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+      "summary": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to CrowdStrike Counter Adversary Operations (CAO), the \"human guided agentic attack\" took place between October 4 and 9, 2026, and involved the attacker compromising the Apereo",
+      "published": "2026-12-07 17:50:04",
+      "timestamp": 1796665804
+    },
     {
       "id": "88dacbb015755b952d86edafeb4c7a2a511ea37a",
       "source": "The Hacker News",
@@ -62,6 +122,16 @@
       "timestamp": 1796646102
     },
     {
+      "id": "b6485c098c5520891ed8ef86ecd69bcd4f321e06",
+      "source": "CISA Alerts",
+      "source_category": "Blue Team",
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk esta",
+      "published": "2026-12-07 12:00:00",
+      "timestamp": 1796644800
+    },
+    {
       "id": "8dd7d00830a3aa4d35f73ae86d2e53626e51ddc0",
       "source": "The Hacker News",
       "source_category": "General",
@@ -82,11 +152,11 @@
       "timestamp": 1796642307
     },
     {
-      "id": "46ced14a3a947217c3eab847b709539ac6930be7",
+      "id": "8c1428dc77f6f9d5d3e3e96270e104dc16ec5245",
       "source": "BleepingComputer",
       "source_category": "General",
-      "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
-      "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+      "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
       "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
       "published": "2026-12-07 09:34:17",
       "timestamp": 1796636057
@@ -172,36 +242,6 @@
       "timestamp": 1796577794
     },
     {
-      "id": "6961aa51cbd84936be6b2092d9719d377fae4494",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Monash IVF data breach exposes fertility, patient data",
-      "link": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
-      "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
-      "published": "2026-12-06 15:13:25",
-      "timestamp": 1796570005
-    },
-    {
-      "id": "63b57efccd5db6219ee72883ec2d09f02be26972",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Mixpanel discloses new security breach impacting customers",
-      "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-      "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
-      "published": "2026-12-05 20:33:30",
-      "timestamp": 1796502810
-    },
-    {
-      "id": "18a9f1a0f13259bc506c7c1192bf3b9202e67872",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-      "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-      "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
-      "published": "2026-12-05 19:29:11",
-      "timestamp": 1796498951
-    },
-    {
       "id": "3ef74237cdd9853589d051fd602de6a902605ae4",
       "source": "The Hacker News",
       "source_category": "General",
@@ -220,26 +260,6 @@
       "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.",
       "published": "2026-12-05 17:28:53",
       "timestamp": 1796491733
-    },
-    {
-      "id": "ef751487c4fc1e0f65bfe9638b5878860ea8d5bb",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "GL.iNet admits using reverse shells on routers during breach response",
-      "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-      "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
-      "published": "2026-12-05 15:05:15",
-      "timestamp": 1796483115
-    },
-    {
-      "id": "c0a6c750c53b5f92bf5991510be7925b70e054c3",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "CTM360: Fake Google Play and App Store pages push casino scams",
-      "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
-      "summary": "[...]",
-      "published": "2026-12-05 14:10:19",
-      "timestamp": 1796479819
     },
     {
       "id": "d0e8a941eec569f68dbd226f8b433e86ca402339",
@@ -712,16 +732,6 @@
       "timestamp": 1796106408
     },
     {
-      "id": "725566be9c4066805ca3b24d7b456c52bf67b964",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
-      "link": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
-      "summary": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin prior to version 3.24.2, which was released on November 19, 2026. According to WP Rocket's website, the premium caching plugin is used by more",
-      "published": "2026-12-01 06:20:22",
-      "timestamp": 1796106022
-    },
-    {
       "id": "d396cad844bb92f77d18c9e48bf3b955ba6130ec",
       "source": "CISA Alerts",
       "source_category": "Blue Team",
@@ -1082,22 +1092,22 @@
       "timestamp": 1793016000
     },
     {
-      "id": "747b16d89c4325ffc271bed09c4d93c93995e042",
-      "source": "CISA Alerts",
-      "source_category": "Blue Team",
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "link": "https://www.cisa.gov/news-events/alerts/2026/10/23/cisa-adds-one-known-exploited-vulnerability-catalog-0",
-      "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-110447 Collabora Online \u2013 Built-in CODE Server OS Command Injection Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements fo",
-      "published": "2026-10-23 12:00:00",
-      "timestamp": 1792756800
-    },
-    {
       "id": "1e8a37165f94e07c1fb1bd857a80eca5f4b002d6",
       "source": "CISA Alerts",
       "source_category": "Blue Team",
       "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
       "link": "https://www.cisa.gov/news-events/alerts/2026/10/23/cisa-adds-one-known-exploited-vulnerability-catalog",
       "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-114625 Arista VeloCloud Orchestrator SQL Injection Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilia",
+      "published": "2026-10-23 12:00:00",
+      "timestamp": 1792756800
+    },
+    {
+      "id": "747b16d89c4325ffc271bed09c4d93c93995e042",
+      "source": "CISA Alerts",
+      "source_category": "Blue Team",
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/10/23/cisa-adds-one-known-exploited-vulnerability-catalog-0",
+      "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-110447 Collabora Online \u2013 Built-in CODE Server OS Command Injection Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements fo",
       "published": "2026-10-23 12:00:00",
       "timestamp": 1792756800
     },
@@ -1142,16 +1152,6 @@
       "timestamp": 1792417736
     },
     {
-      "id": "fc3656d4a22dcd3b33ad70922fe2357b3094dd97",
-      "source": "CISA Alerts",
-      "source_category": "Blue Team",
-      "title": "CISA Urges Patching Critical Vulnerability in BeyondTrust Remote Support",
-      "link": "https://www.cisa.gov/news-events/alerts/2026/10/16/cisa-urges-patching-critical-vulnerability-beyondtrust-remote-support",
-      "summary": "CISA is aware of critical authentication bypass vulnerability CVE-2026-102764, affecting BeyondTrust Remote Support (formerly Bomgar) versions 26.2.3 and earlier. Patches are available for supported versions (24.3.1 and later); organizations using older versions must upgrade first. Cyber threat actors are actively exploiting the vulnerability to gain initial access, then establishing persistence, escalating privileges, and moving laterally. CISA added CVE-2026-102764 to its Known Exploited Vulne",
-      "published": "2026-10-16 12:00:00",
-      "timestamp": 1792152000
-    },
-    {
       "id": "b3a7618faddb8a2d8f795a6b7837a2e36f8c7dfe",
       "source": "CISA Alerts",
       "source_category": "Blue Team",
@@ -1162,14 +1162,14 @@
       "timestamp": 1792152000
     },
     {
-      "id": "3b9d4dc2b9bceac90a1161fc3d6d6031d18ac190",
+      "id": "fc3656d4a22dcd3b33ad70922fe2357b3094dd97",
       "source": "CISA Alerts",
       "source_category": "Blue Team",
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "link": "https://www.cisa.gov/news-events/alerts/2026/10/15/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-21589 Atlassian Multiple Products Files or Directories Accessible to External Parties Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability manageme",
-      "published": "2026-10-15 12:00:00",
-      "timestamp": 1792065600
+      "title": "CISA Urges Patching Critical Vulnerability in BeyondTrust Remote Support",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/10/16/cisa-urges-patching-critical-vulnerability-beyondtrust-remote-support",
+      "summary": "CISA is aware of critical authentication bypass vulnerability CVE-2026-102764, affecting BeyondTrust Remote Support (formerly Bomgar) versions 26.2.3 and earlier. Patches are available for supported versions (24.3.1 and later); organizations using older versions must upgrade first. Cyber threat actors are actively exploiting the vulnerability to gain initial access, then establishing persistence, escalating privileges, and moving laterally. CISA added CVE-2026-102764 to its Known Exploited Vulne",
+      "published": "2026-10-16 12:00:00",
+      "timestamp": 1792152000
     },
     {
       "id": "f43a18b3b59f9e0acadd151954f68f20a76d2fa3",
