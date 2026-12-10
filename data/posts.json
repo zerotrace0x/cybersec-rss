@@ -1,6 +1,66 @@
 {
-  "generated_at": 1796831092,
+  "generated_at": 1796886636,
   "items": [
+    {
+      "id": "097ad1232ef70ba69694e8d267336eb18b21c7ca",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+      "summary": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway that could allow an unauthenticated, remote attacker to",
+      "published": "2026-12-10 06:20:08",
+      "timestamp": 1796883608
+    },
+    {
+      "id": "449c0095dd96dc08ac940c97afb343afd1e11706",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+      "link": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+      "summary": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week. [...]",
+      "published": "2026-12-09 23:05:10",
+      "timestamp": 1796857510
+    },
+    {
+      "id": "a84464a7620b469d1f5db941c9faff476fb2cc7f",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+      "link": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+      "summary": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
+      "published": "2026-12-09 20:57:15",
+      "timestamp": 1796849835
+    },
+    {
+      "id": "bd98787f68416b8e35fb62116ccb652317ae1044",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "ClickFix attacks install OpenCode AI agent to steal victim\u2019s data",
+      "link": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+      "summary": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
+      "published": "2026-12-09 20:11:08",
+      "timestamp": 1796847068
+    },
+    {
+      "id": "a752fce583649b17cd149f01a2cbf42bf84a5416",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+      "link": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+      "summary": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven, is assessed to be a Russian state-aligned operation targeting Kazakhstan, Uzbekistan, Armenia, Azerbaijan, Georgia, and T\u00fcrkiye.",
+      "published": "2026-12-09 17:28:54",
+      "timestamp": 1796837334
+    },
+    {
+      "id": "6bd3e86a36df4f572b37b8a5ac7bea439bc2a6fb",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+      "link": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+      "summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
+      "published": "2026-12-09 15:52:58",
+      "timestamp": 1796831578
+    },
     {
       "id": "369bbdf5fb262476d94ffb781a94d2f6e75ec335",
       "source": "BleepingComputer",
@@ -12,6 +72,26 @@
       "timestamp": 1796828471
     },
     {
+      "id": "75e85865c304981b0a79318c8ba8028bd965e78f",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+      "link": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+      "summary": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday. glibc ships with major Linux distributions, and fixed packages are already out for Ubuntu and Debian. Tracked as CVE-2026-136270 (CVSS score: 7.8), the issue affects glibc versions 2.2 through",
+      "published": "2026-12-09 14:54:01",
+      "timestamp": 1796828041
+    },
+    {
+      "id": "aab71c82d1030403d655b586139f157ec2049fc2",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+      "link": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+      "summary": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas, and manufacturing sites at scale. The malware has been codenamed TURNTAG by Dragos, which attributed the artifact to a threat group it calls",
+      "published": "2026-12-09 14:27:04",
+      "timestamp": 1796826424
+    },
+    {
       "id": "54b34ea7efa4348bd975a36fad6fc8d47635cb80",
       "source": "The Hacker News",
       "source_category": "General",
@@ -20,6 +100,16 @@
       "summary": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday. The escape worked in gVisor's default configuration, and the last fix was shipped last week. Operators who run untrusted containers on gVisor",
       "published": "2026-12-09 12:40:00",
       "timestamp": 1796820000
+    },
+    {
+      "id": "02e14c19329832db3ff09c87c0a2c7824e37a021",
+      "source": "CISA Alerts",
+      "source_category": "Blue Team",
+      "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
+      "summary": "CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-23871 Meta Platforms WhatsApp Improper Input Validation Vulnerability CVE-2026-52910 Linux Kernel BPF Reuseport Race Condition Vulnerability CVE-2026-131530 Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability CVE-2026-142748 Microsoft .NET Framework Code Injection Vulnerability CVE-2026-144435 F5 A",
+      "published": "2026-12-09 12:00:00",
+      "timestamp": 1796817600
     },
     {
       "id": "f6b4cd1114b51016baf358a7a1da60a5e6ea4821",
@@ -212,26 +302,6 @@
       "timestamp": 1796763348
     },
     {
-      "id": "a018b4f014a1253d2965df4a31bf720edbd424f5",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Microsoft releases Windows 10 KB5134642 extended security update",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
-      "summary": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]",
-      "published": "2026-12-08 19:55:16",
-      "timestamp": 1796759716
-    },
-    {
-      "id": "a718c812841786a8aa85ecdf6e95c442b20f5495",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Texas Workforce Commission down for days amid account hijack reports",
-      "link": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
-      "summary": "The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenance.\" The outage followed reports from Texas residents that attackers hijacked their accounts overnight, changing email addresses, bank details and MFA settings. [...]",
-      "published": "2026-12-08 19:34:56",
-      "timestamp": 1796758496
-    },
-    {
       "id": "e1569df355275fec646a170e515c220fe3d6e144",
       "source": "Microsoft Security Blog",
       "source_category": "Blue Team",
@@ -240,26 +310,6 @@
       "summary": "Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data. The post ClickFix campaign targets crypto users with AI coding agent appeared first on Microsoft Security Blog.",
       "published": "2026-12-08 19:31:32",
       "timestamp": 1796758292
-    },
-    {
-      "id": "8d6c33b2dc300b3334c29e9a66d30af83e3df663",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
-      "summary": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]",
-      "published": "2026-12-08 19:03:53",
-      "timestamp": 1796756633
-    },
-    {
-      "id": "3bb07724eb9258f5581425e52d77ee06bb2939c6",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "New macOS malware hides remote access behind virtual display",
-      "link": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
-      "summary": "A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers. [...]",
-      "published": "2026-12-08 18:55:03",
-      "timestamp": 1796756103
     },
     {
       "id": "bbe16c7c29efafca4ec56e0d769dc3db80f96c0e",
@@ -662,26 +712,6 @@
       "timestamp": 1796307189
     },
     {
-      "id": "048b54edf257f5bb1d3b480bbc66a06792138610",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
-      "link": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
-      "summary": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover. Attackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up access to their accounts. These aren't necessarily new techniques. AI is simply making them faster and easier to scale. Even organizations using phishing-resistant MFA can",
-      "published": "2026-12-03 12:34:55",
-      "timestamp": 1796301295
-    },
-    {
-      "id": "59ed4706950a05d45ad4beeb5168718cd264a951",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Patches Take Weeks, Here's What to Do Until Then",
-      "link": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
-      "summary": "When a new vulnerability comes out, most teams wait for the patch. The problem is that\u2019s usually still weeks away, and exposure starts long before then. Today, that waiting time matters more and more, because attackers are increasingly breaking in through vulnerabilities. Verizon's 2026 Data Breach Investigations Report found that exploiting a vulnerability is now the most common entry point",
-      "published": "2026-12-03 12:03:32",
-      "timestamp": 1796299412
-    },
-    {
       "id": "512aa1610e0178ef64eb7284359df2f6656875a5",
       "source": "CISA Alerts",
       "source_category": "Blue Team",
@@ -690,26 +720,6 @@
       "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-87887 Acronis Backup Incorrect Authorization Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Exec",
       "published": "2026-12-03 12:00:00",
       "timestamp": 1796299200
-    },
-    {
-      "id": "a31a3deda2a1b2bd9e72836201d8f95d4f8dbeff",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
-      "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
-      "summary": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, and security researcher Duarte Santos published his full analysis on Tuesday. No confirmed attacks using the flaw have",
-      "published": "2026-12-03 09:33:45",
-      "timestamp": 1796290425
-    },
-    {
-      "id": "5ae8f9a810c725a7fe4e9dc55c71676cb8a25f9e",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
-      "link": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
-      "summary": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with an aim to harvest cloud and AI-service credentials. \"In attempting to breach our systems, the malicious agent rotated through disposable accounts and proxies,",
-      "published": "2026-12-03 08:56:46",
-      "timestamp": 1796288206
     },
     {
       "id": "d25ccce69aa6afc0f97e094a29c55c6315a9b033",
@@ -1102,22 +1112,22 @@
       "timestamp": 1793016000
     },
     {
-      "id": "1e8a37165f94e07c1fb1bd857a80eca5f4b002d6",
-      "source": "CISA Alerts",
-      "source_category": "Blue Team",
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "link": "https://www.cisa.gov/news-events/alerts/2026/10/23/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-114625 Arista VeloCloud Orchestrator SQL Injection Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilia",
-      "published": "2026-10-23 12:00:00",
-      "timestamp": 1792756800
-    },
-    {
       "id": "747b16d89c4325ffc271bed09c4d93c93995e042",
       "source": "CISA Alerts",
       "source_category": "Blue Team",
       "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
       "link": "https://www.cisa.gov/news-events/alerts/2026/10/23/cisa-adds-one-known-exploited-vulnerability-catalog-0",
       "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-110447 Collabora Online \u2013 Built-in CODE Server OS Command Injection Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements fo",
+      "published": "2026-10-23 12:00:00",
+      "timestamp": 1792756800
+    },
+    {
+      "id": "1e8a37165f94e07c1fb1bd857a80eca5f4b002d6",
+      "source": "CISA Alerts",
+      "source_category": "Blue Team",
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/10/23/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-114625 Arista VeloCloud Orchestrator SQL Injection Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilia",
       "published": "2026-10-23 12:00:00",
       "timestamp": 1792756800
     },
@@ -1168,16 +1178,6 @@
       "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
       "link": "https://www.cisa.gov/news-events/alerts/2026/10/16/cisa-adds-two-known-exploited-vulnerabilities-catalog",
       "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2025-61624 Fortinet Multiple Products Path Traversal Vulnerability CVE-2026-102764 BeyondTrust Remote Support Authentication Bypass by Spoofing Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Securi",
-      "published": "2026-10-16 12:00:00",
-      "timestamp": 1792152000
-    },
-    {
-      "id": "fc3656d4a22dcd3b33ad70922fe2357b3094dd97",
-      "source": "CISA Alerts",
-      "source_category": "Blue Team",
-      "title": "CISA Urges Patching Critical Vulnerability in BeyondTrust Remote Support",
-      "link": "https://www.cisa.gov/news-events/alerts/2026/10/16/cisa-urges-patching-critical-vulnerability-beyondtrust-remote-support",
-      "summary": "CISA is aware of critical authentication bypass vulnerability CVE-2026-102764, affecting BeyondTrust Remote Support (formerly Bomgar) versions 26.2.3 and earlier. Patches are available for supported versions (24.3.1 and later); organizations using older versions must upgrade first. Cyber threat actors are actively exploiting the vulnerability to gain initial access, then establishing persistence, escalating privileges, and moving laterally. CISA added CVE-2026-102764 to its Known Exploited Vulne",
       "published": "2026-10-16 12:00:00",
       "timestamp": 1792152000
     },
