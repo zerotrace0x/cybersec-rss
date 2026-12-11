@@ -1,6 +1,296 @@
 {
-  "generated_at": 1796886636,
+  "generated_at": 1796954725,
   "items": [
+    {
+      "id": "c13f66e58f54607c3d59774e62f07ade9b1ea52d",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+      "link": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+      "summary": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]",
+      "published": "2026-12-10 23:15:51",
+      "timestamp": 1796944551
+    },
+    {
+      "id": "173cb62f38342480ae7a55f1bbe9b0f786e9f87b",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
+      "summary": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]",
+      "published": "2026-12-10 22:37:40",
+      "timestamp": 1796942260
+    },
+    {
+      "id": "dce7ff2c102f7ca99c63db6abd558fe102ce01c5",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
+      "link": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
+      "summary": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers. [...]",
+      "published": "2026-12-10 21:38:10",
+      "timestamp": 1796938690
+    },
+    {
+      "id": "bd7c665e8ccad0a1408c810e0a3be1ba9425ed08",
+      "source": "Microsoft Security Blog",
+      "source_category": "Blue Team",
+      "title": "From first alert to verified outcome: How to operationalize Microsoft Perception",
+      "link": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424",
+      "summary": "How to operationalize Microsoft Perception in five steps: get ready, start with your SOC, expand into proactive protection, validate your first week, and measure impact. The post From first alert to verified outcome: How to operationalize Microsoft Perception appeared first on Microsoft Security Blog.",
+      "published": "2026-12-10 20:37:18",
+      "timestamp": 1796935038
+    },
+    {
+      "id": "54ab36f362e556dbaaef832f196e19c5ce7ab555",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+      "summary": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
+      "published": "2026-12-10 20:18:19",
+      "timestamp": 1796933899
+    },
+    {
+      "id": "01064b3f3dbddf76b2232e50f3d4a044dd25a723",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+      "link": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+      "summary": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly higher. [...]",
+      "published": "2026-12-10 19:39:59",
+      "timestamp": 1796931599
+    },
+    {
+      "id": "59ca6728ee9210f59b9125c90d08ca021d64d0cd",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+      "link": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+      "summary": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface. \"An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated",
+      "published": "2026-12-10 18:44:25",
+      "timestamp": 1796928265
+    },
+    {
+      "id": "4b966f8b336c77f02f80c75a067935ab50e99d07",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+      "link": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+      "summary": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw. \"An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS software allows an",
+      "published": "2026-12-10 18:18:28",
+      "timestamp": 1796926708
+    },
+    {
+      "id": "b39835d01588e376a479bcfb396d4ca35c511c6c",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
+      "link": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
+      "summary": "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up helping the wrong people. There\u2019s also a strange gap between what attackers are already doing with AI and what researchers are still trying to understand about it. Meanwhile, some",
+      "published": "2026-12-10 18:07:02",
+      "timestamp": 1796926022
+    },
+    {
+      "id": "62cda301fbc79f5607712b8d70b6296da99156f0",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+      "link": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
+      "summary": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application serializes or parses data that an attacker can influence, and both teams demonstrated them in testing. No fixed orjson release exists, and the",
+      "published": "2026-12-10 17:43:18",
+      "timestamp": 1796924598
+    },
+    {
+      "id": "98006b3dd3fe6f5053a18bd2867fcea6fb1ec67d",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Threat hunting with Wazuh: Finding threats that evade detection",
+      "link": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
+      "summary": "Attackers increasingly use stolen credentials, legitimate system tools, and cloud services to evade automated security detection. Wazuh explains how proactive threat hunting can uncover compromised AWS access keys, eBPF-based Linux attacks, and Windows persistence techniques. [...]",
+      "published": "2026-12-10 17:28:06",
+      "timestamp": 1796923686
+    },
+    {
+      "id": "7fc56b7f8c357cb07b4c82a706b91f4b4ce1315b",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
+      "summary": "Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]",
+      "published": "2026-12-10 17:14:11",
+      "timestamp": 1796922851
+    },
+    {
+      "id": "1d7ab702447dba7795b9267c5cef8b08fe086956",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
+      "link": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
+      "summary": "Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday. His exploits did not need a user namespace, a kernel feature that defenders often restrict to make this kind of attack harder. Fixes for both are already in the main Linux branches. The flaws sit in how the kernel handles network",
+      "published": "2026-12-10 16:23:21",
+      "timestamp": 1796919801
+    },
+    {
+      "id": "22f28628359e2e12508f6ccfb950085fe2da4972",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Nestl\u00e9 confirms cyberattack impacting customer, partner data",
+      "link": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
+      "summary": "Nestl\u00e9 has confirmed that attackers breached its systems and accessed information belonging to employees, consumers, and business partners. [...]",
+      "published": "2026-12-10 14:04:41",
+      "timestamp": 1796911481
+    },
+    {
+      "id": "83be693656e32ad15432621b2947f4e70fef5f56",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
+      "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
+      "summary": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. The vulnerability, tracked as CVE-2026-142748 (CVSS score: 9.8), was discovered by Searchlight Cyber researcher Adam Kues in the ASP.NET Framework and Microsoft's Internet Information Services (IIS) web server. It was",
+      "published": "2026-12-10 14:00:57",
+      "timestamp": 1796911257
+    },
+    {
+      "id": "a3667f0451091a353b7e9f8ce185df22b679813c",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
+      "link": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
+      "summary": "ChatGPT is experiencing elevated errors on the web, with users reporting difficulties loading conversations, accessing Projects, GPTs, and other features. OpenAI has also confirmed problems affecting Codex Web. [...]",
+      "published": "2026-12-10 12:15:11",
+      "timestamp": 1796904911
+    },
+    {
+      "id": "a82106fc68f44b1b4c3f0c233501450bb01acb01",
+      "source": "CISA Alerts",
+      "source_category": "Blue Team",
+      "title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching",
+      "summary": "Purpose CISA strongly urges organizations to patch a critical vulnerability affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748, known as \u201cNemesIIS,\u201d is a code-injection vulnerability that can allow unauthenticated remote code execution by sending a specially crafted HTTP request to an affected IIS/ASP.NET server, including default applications. Successful exploitation of this vulnerability could result in cyber threat actors stealing data",
+      "published": "2026-12-10 12:00:00",
+      "timestamp": 1796904000
+    },
+    {
+      "id": "9e2f8f191a3e9719f12c1aa10587774caa94f71a",
+      "source": "CISA Alerts",
+      "source_category": "Blue Team",
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-0342 Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability CVE-2026-105519 Microsoft Windows Improper Resolution of Path Equivalence Vulnerability CVE-2026-136858 JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability CVE-2026-147577 Fortinet FortiAnalyzer and FortiManager Improper Authentication Vuln",
+      "published": "2026-12-10 12:00:00",
+      "timestamp": 1796904000
+    },
+    {
+      "id": "b14f5329a6c8fea7b68119b5ea8d5849732e3d2b",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "The Hacker's Toolkit Is Already on Your Endpoints \u2014 This Webinar Shows How to Spot It",
+      "link": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
+      "summary": "Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators. But this time, it could be an attacker. How would your team tell the difference? In Bitdefender's 2025 analysis of 700,000 incidents, living-off-the-land (LOTL) binaries appeared in 84% of attacks. Yet malicious activity represents only a tiny fraction of everyday",
+      "published": "2026-12-10 11:19:29",
+      "timestamp": 1796901569
+    },
+    {
+      "id": "a5e2a917eacb3b615b708e1c18465006e18466a4",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Microsoft fixes printing issues triggered by security updates",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
+      "summary": "Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updates. [...]",
+      "published": "2026-12-10 10:52:26",
+      "timestamp": 1796899946
+    },
+    {
+      "id": "c9d3ce714f11015d395aff26d0ff1e37023acbc0",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+      "link": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
+      "summary": "Microsoft ha\u0219 disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent. \"The campaign uses a fake CAPTCHA to instruct targets to paste a PowerShell command into the Windows Run dialog box,\" the tech giant said. \"The command downloads an installer that adds a malicious PDF",
+      "published": "2026-12-10 10:45:54",
+      "timestamp": 1796899554
+    },
+    {
+      "id": "f335b282888c7c500b9d90547d6fcece68682336",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+      "summary": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]",
+      "published": "2026-12-10 09:44:22",
+      "timestamp": 1796895862
+    },
+    {
+      "id": "48f2d1772c9ea31eacd67e88756ad1f2219e8312",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Microsoft confirms Bluetooth issues after December Windows updates",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
+      "summary": "Microsoft has confirmed that this month's Windows 11 KB5135566 security update is causing Bluetooth issues that prevent users from making calls using hands-free devices. [...]",
+      "published": "2026-12-10 08:40:20",
+      "timestamp": 1796892020
+    },
+    {
+      "id": "aad29d1a11d21124d79298386fdc7e01dbdb800d",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+      "link": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
+      "summary": "The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor Department has opened a criminal probe as attacks hit unemployment systems in at least 17 states. [...]",
+      "published": "2026-12-10 08:01:11",
+      "timestamp": 1796889671
+    },
+    {
+      "id": "e666775dad5e6a791a80247c333bae3b8f9ae4e6",
+      "source": "Google Project Zero",
+      "source_category": "Research",
+      "title": "Testing ubiquitous binary formats, Part 1: zlib(s)",
+      "link": "https://projectzero.google/2026/12/ubiquitous-binary-zlib.html",
+      "summary": "Some of the most ubiquitous attack surfaces are in complex low-level binary parsers - like compression libraries and media decoders - that are tedious to manually audit and test. Over the past few years, I have spent a lot of time manually auditing and using LLMs to audit these codebases. With both of these methods, I noticed that verifying assumptions I had about the codebase (by writing tests or proofs of concept) took an unreasonable amount of time and oftentimes in deep code paths LLMs have ",
+      "published": "2026-12-10 08:00:00",
+      "timestamp": 1796889600
+    },
+    {
+      "id": "c406675ded6619b5ab7605a7b06edc1c07eac493",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+      "summary": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]",
+      "published": "2026-12-10 07:35:31",
+      "timestamp": 1796888131
+    },
+    {
+      "id": "42d1bd8b498aa3dbdfeb2ddc9c90cca476c67cff",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+      "link": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+      "summary": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. Only servers that have HTTP/2 turned on and that perform reverse DNS lookups of a client's address are affected. Version 2.4.72, released yesterday, fixes the flaw. The Apache Software Foundation",
+      "published": "2026-12-10 07:27:01",
+      "timestamp": 1796887621
+    },
+    {
+      "id": "fc82b098af86f58a9f8d4206f917b71a4673de50",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+      "link": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+      "summary": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network. The activity took the form of a crafted HTTP POST request containing a JSON-based .NET",
+      "published": "2026-12-10 06:41:22",
+      "timestamp": 1796884882
+    },
+    {
+      "id": "da56ee5fc0898e77d733765ea2db4cdcd546fef4",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+      "link": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+      "summary": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails and F5 AI Red Team. \"When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set",
+      "published": "2026-12-10 06:25:53",
+      "timestamp": 1796883953
+    },
     {
       "id": "097ad1232ef70ba69694e8d267336eb18b21c7ca",
       "source": "The Hacker News",
@@ -22,26 +312,6 @@
       "timestamp": 1796857510
     },
     {
-      "id": "a84464a7620b469d1f5db941c9faff476fb2cc7f",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Bare metal host Latitude.sh breach led to customer server hacks",
-      "link": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
-      "summary": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
-      "published": "2026-12-09 20:57:15",
-      "timestamp": 1796849835
-    },
-    {
-      "id": "bd98787f68416b8e35fb62116ccb652317ae1044",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "ClickFix attacks install OpenCode AI agent to steal victim\u2019s data",
-      "link": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
-      "summary": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
-      "published": "2026-12-09 20:11:08",
-      "timestamp": 1796847068
-    },
-    {
       "id": "a752fce583649b17cd149f01a2cbf42bf84a5416",
       "source": "The Hacker News",
       "source_category": "General",
@@ -50,26 +320,6 @@
       "summary": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven, is assessed to be a Russian state-aligned operation targeting Kazakhstan, Uzbekistan, Armenia, Azerbaijan, Georgia, and T\u00fcrkiye.",
       "published": "2026-12-09 17:28:54",
       "timestamp": 1796837334
-    },
-    {
-      "id": "6bd3e86a36df4f572b37b8a5ac7bea439bc2a6fb",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
-      "link": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
-      "summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
-      "published": "2026-12-09 15:52:58",
-      "timestamp": 1796831578
-    },
-    {
-      "id": "369bbdf5fb262476d94ffb781a94d2f6e75ec335",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
-      "link": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
-      "summary": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations can strengthen identity security across onboarding and account recovery. [...]",
-      "published": "2026-12-09 15:01:11",
-      "timestamp": 1796828471
     },
     {
       "id": "75e85865c304981b0a79318c8ba8028bd965e78f",
@@ -112,16 +362,6 @@
       "timestamp": 1796817600
     },
     {
-      "id": "f6b4cd1114b51016baf358a7a1da60a5e6ea4821",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Microsoft resolves SQL Server issues caused by Windows updates",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
-      "summary": "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]",
-      "published": "2026-12-09 11:56:28",
-      "timestamp": 1796817388
-    },
-    {
       "id": "2bcbf85c8b160643a2c22b5421a99151fe41c6b5",
       "source": "The Hacker News",
       "source_category": "General",
@@ -150,56 +390,6 @@
       "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts. \"The attackers did not modify plugin source code on WordPress.org. Instead, the threat actors poisoned the remote notification feeds",
       "published": "2026-12-09 11:07:42",
       "timestamp": 1796814462
-    },
-    {
-      "id": "dbd79aefa8372c33fafa9127f51a28517df708a0",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Emperador ransomware uses new SystemKiller tool to disable security",
-      "link": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
-      "summary": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
-      "published": "2026-12-09 11:00:00",
-      "timestamp": 1796814000
-    },
-    {
-      "id": "d01eb36175c77ac3ee8c8b84498654ab0255d755",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
-      "link": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
-      "summary": "\u200bIvanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]",
-      "published": "2026-12-09 10:50:25",
-      "timestamp": 1796813425
-    },
-    {
-      "id": "532c0a0fcee5495643b0c3f3750d91df0e52d7e7",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Microsoft fixes boot issues caused by recent Windows updates",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
-      "summary": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]",
-      "published": "2026-12-09 09:44:22",
-      "timestamp": 1796809462
-    },
-    {
-      "id": "59d0b9d272250686a83d0f3d4e4f433698a140e4",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
-      "summary": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access and Citrix remote access portals. [...]",
-      "published": "2026-12-09 09:00:37",
-      "timestamp": 1796806837
-    },
-    {
-      "id": "4e3932af057f99c0a21ff25f61112d049054da33",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
-      "link": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
-      "summary": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]",
-      "published": "2026-12-09 08:25:38",
-      "timestamp": 1796804738
     },
     {
       "id": "585d75f9e2ac0804800a0254ebb9cee55c67f9b9",
@@ -260,46 +450,6 @@
       "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.",
       "published": "2026-12-09 00:42:14",
       "timestamp": 1796776934
-    },
-    {
-      "id": "508f6a367b82949ad1f92d0b7945c5b768b99902",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
-      "link": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
-      "summary": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [...]",
-      "published": "2026-12-08 22:56:57",
-      "timestamp": 1796770617
-    },
-    {
-      "id": "602af810155336c19d72952b474a60490e2c64b0",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
-      "summary": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]",
-      "published": "2026-12-08 22:26:09",
-      "timestamp": 1796768769
-    },
-    {
-      "id": "ce5a68b47f5f4e455ad265bb0b7a78fc8b60499a",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
-      "link": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
-      "summary": "AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]",
-      "published": "2026-12-08 21:55:55",
-      "timestamp": 1796766955
-    },
-    {
-      "id": "52b5d9c3f211be9ab256451d03df9d8cff2df34c",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
-      "link": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
-      "summary": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]",
-      "published": "2026-12-08 20:55:48",
-      "timestamp": 1796763348
     },
     {
       "id": "e1569df355275fec646a170e515c220fe3d6e144",
@@ -592,106 +742,6 @@
       "timestamp": 1796385600
     },
     {
-      "id": "4bd31edbcdd12897b0520ba245872ac2a74f0bc5",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-      "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
-      "summary": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company says it will stop sending prompts like these. It described the responses on Wednesday as a security countermeasure against suspected automated abuse. Its",
-      "published": "2026-12-04 11:36:14",
-      "timestamp": 1796384174
-    },
-    {
-      "id": "48ecf6b13bf6bb72387bfedd68ddeb7e0718efcc",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
-      "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
-      "summary": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down. The opposite happened. Researchers tracking the framework counted every publicly exposed ARTEX console in Validin crawl",
-      "published": "2026-12-04 11:01:47",
-      "timestamp": 1796382107
-    },
-    {
-      "id": "fa686f1e41f095f3127d9346a78637baf0586d96",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
-      "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
-      "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique is one of nine vulnerabilities detailed in the report, five of which it lists as having no public fix. Zimbra released version 10.1.22 the same day, but the",
-      "published": "2026-12-04 07:26:58",
-      "timestamp": 1796369218
-    },
-    {
-      "id": "6da307978ebef253590a40fd76117c585be5572f",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-      "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
-      "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme. As part of the National Cyber Action Plan due to be announced later this month, hospitals, councils, and schools will be banned from paying ransoms",
-      "published": "2026-12-04 07:08:57",
-      "timestamp": 1796368137
-    },
-    {
-      "id": "f5c96d2151d74f26f7f8139088c94a0363af663a",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-      "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, CVE-2026-87887 (CVSS score: 7.5), has been",
-      "published": "2026-12-04 04:19:14",
-      "timestamp": 1796357954
-    },
-    {
-      "id": "8bba7cc87d378ae56621683b2b54ee57ed467ed8",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
-      "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
-      "summary": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug, tracked as CVE-2026-139281, is rated 9.1 out of 10 by Red Hat and requires no credentials or user interaction. It comes into play only where fragmented IPv6 traffic reaches a vulnerable kernel.",
-      "published": "2026-12-03 18:23:43",
-      "timestamp": 1796322223
-    },
-    {
-      "id": "d6354b5576fbdef3aafee3eec09265f5a9d385ad",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
-      "link": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
-      "summary": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it. Some are using AI to collect and sort stolen credentials. Others are hiding malicious code in places few people think to check. Even security checks are being used as bait,",
-      "published": "2026-12-03 17:45:35",
-      "timestamp": 1796319935
-    },
-    {
-      "id": "32c7414ffbe247cc6fc087fbc1f385a8ed3497f7",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
-      "link": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
-      "summary": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action. The one requirement is network access to the controller's online services, the interface used to program and manage it. Thirteen of the 26 affected products have a fixed version",
-      "published": "2026-12-03 17:43:10",
-      "timestamp": 1796319790
-    },
-    {
-      "id": "710f39165f0e5bdc1f5c550cf8bb73588e0b9cad",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
-      "link": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
-      "summary": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload. The campaign, according to Island, has been active since September 25, 2026, and spans four waves and eight packages, with the attacker progressively iterating its evasion",
-      "published": "2026-12-03 17:24:41",
-      "timestamp": 1796318681
-    },
-    {
-      "id": "329938361274e935b91f7fb35c42ce8f74ef4404",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
-      "link": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
-      "summary": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and point an agent such as Claude, Cursor, or Cline at it before it runs. In an isolated test, the",
-      "published": "2026-12-03 17:04:49",
-      "timestamp": 1796317489
-    },
-    {
       "id": "16e3a1f8d7d90ed9d1c9fd074116c66cd5fbfdd1",
       "source": "Microsoft Security Blog",
       "source_category": "Blue Team",
@@ -700,16 +750,6 @@
       "summary": "This month\u2019s In the Loop focuses on their practical implications for security, endpoint, and identity teams. The post What\u2019s new in Microsoft Security: December 2026 appeared first on Microsoft Security Blog.",
       "published": "2026-12-03 17:00:00",
       "timestamp": 1796317200
-    },
-    {
-      "id": "c1bb8851964c9bacc0063686c4364a09764ee632",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
-      "link": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
-      "summary": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe. \"Instead of a bogus MSI installer, the infostealer now arrives as a heavily obfuscated JScript file that unpacks a PowerShell stager, a small loader, a",
-      "published": "2026-12-03 14:13:09",
-      "timestamp": 1796307189
     },
     {
       "id": "512aa1610e0178ef64eb7284359df2f6656875a5",
@@ -912,14 +952,14 @@
       "timestamp": 1794970324
     },
     {
-      "id": "61308139aade119f1ee0e33ebb12b2f469d75f71",
-      "source": "Microsoft Security Blog",
+      "id": "886f5ab2fea31a77a090d20afdf037112035e5cc",
+      "source": "CISA Alerts",
       "source_category": "Blue Team",
-      "title": "Security for the agentic era, powered by Microsoft Perception",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/11/17/security-for-the-agentic-era-powered-by-microsoft-perception/",
-      "summary": "Read about updates to Microsoft Perception and the new Microsoft Security cyber stack to defend against threats, secure agents, and protect your digital estate. The post Security for the agentic era, powered by Microsoft Perception appeared first on Microsoft Security Blog.",
-      "published": "2026-11-17 18:14:00",
-      "timestamp": 1794939240
+      "title": "Critical Java Vulnerability Requires Immediate Patching",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/11/17/critical-java-vulnerability-requires-immediate-patching",
+      "summary": "Purpose CISA strongly urges organizations to immediately patch the recently disclosed Oracle Java vulnerability CVE-2026-114938. This critical memory-corruption vulnerability, known as \u201cJava4Shell,\u201d affects the Base64 decoder of the x86-64 HotSpot Java Virtual Machine (JVM), which is part of the Java Development Kit (JDK). Specially crafted Base64 input could crash the JVM and allow for unauthenticated remote code execution. Actions to take CISA urges organizations to take the following actions:",
+      "published": "2026-11-17 12:00:00",
+      "timestamp": 1794916800
     },
     {
       "id": "3200ae1373b041175f9f3d458493e183dcec37a3",
@@ -928,16 +968,6 @@
       "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
       "link": "https://www.cisa.gov/news-events/alerts/2026/11/17/cisa-adds-one-known-exploited-vulnerability-catalog",
       "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-115731 Perforce Puppet Enterprise Deserialization of Untrusted Data Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements fo",
-      "published": "2026-11-17 12:00:00",
-      "timestamp": 1794916800
-    },
-    {
-      "id": "886f5ab2fea31a77a090d20afdf037112035e5cc",
-      "source": "CISA Alerts",
-      "source_category": "Blue Team",
-      "title": "Critical Java Vulnerability Requires Immediate Patching",
-      "link": "https://www.cisa.gov/news-events/alerts/2026/11/17/critical-java-vulnerability-requires-immediate-patching",
-      "summary": "Purpose CISA strongly urges organizations to immediately patch the recently disclosed Oracle Java vulnerability CVE-2026-114938. This critical memory-corruption vulnerability, known as \u201cJava4Shell,\u201d affects the Base64 decoder of the x86-64 HotSpot Java Virtual Machine (JVM), which is part of the Java Development Kit (JDK). Specially crafted Base64 input could crash the JVM and allow for unauthenticated remote code execution. Actions to take CISA urges organizations to take the following actions:",
       "published": "2026-11-17 12:00:00",
       "timestamp": 1794916800
     },
@@ -1152,16 +1182,6 @@
       "timestamp": 1792584000
     },
     {
-      "id": "65d77e11329993cdbd6e06e74ec76a06dc3448b9",
-      "source": "CISA Alerts",
-      "source_category": "Blue Team",
-      "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
-      "link": "https://www.cisa.gov/news-events/alerts/2026/10/20/cisa-adds-six-known-exploited-vulnerabilities-catalog",
-      "summary": "CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-96652 Plex Media Server Server-Side Request Forgery (SSRF) Vulnerability CVE-2026-96654 Plex Media Server Improper Neutralization of Encoded URI Schemes in a Web Page Vulnerability CVE-2026-96655 Plex Media Server Server-Side Request Forgery (SSRF) Vulnerability CVE-2026-96656 Plex Media Server External Control of File Name or Path Vulnerability CVE-2026",
-      "published": "2026-10-20 12:00:00",
-      "timestamp": 1792497600
-    },
-    {
       "id": "5263ce2bfe1fbcd8d6236e90eec33dc1db8aa762",
       "source": "Krebs on Security",
       "source_category": "General",
@@ -1170,16 +1190,6 @@
       "summary": "U.S. federal investigators pursuing the ShinyHunters hacking group that recently stole highly sensitive data from the FBI have identified executives at two different ransomware negotiation firms who maintained unusually close relations with the extortion group, KrebsOnSecurity has learned. Sources close to the investigation say one of the executives in the United States even helped ShinyHunters operate a website that pressured victims into paying a ransom.",
       "published": "2026-10-19 13:48:56",
       "timestamp": 1792417736
-    },
-    {
-      "id": "b3a7618faddb8a2d8f795a6b7837a2e36f8c7dfe",
-      "source": "CISA Alerts",
-      "source_category": "Blue Team",
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "link": "https://www.cisa.gov/news-events/alerts/2026/10/16/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2025-61624 Fortinet Multiple Products Path Traversal Vulnerability CVE-2026-102764 BeyondTrust Remote Support Authentication Bypass by Spoofing Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Securi",
-      "published": "2026-10-16 12:00:00",
-      "timestamp": 1792152000
     },
     {
       "id": "6fc2cf657e4a8ae68a6337eb0977443110441658",
@@ -1240,16 +1250,6 @@
       "summary": "In my previous blog post I mentioned the GetProcessHandleFromHwnd API. This was an API I didn\u2019t know existed until I found a publicly disclosed UAC bypass using the Quick Assist UI Access application. This API looked interesting so I thought I should take a closer look. I typically start by reading the documentation for an API I don\u2019t know about, assuming it\u2019s documented at all. It can give you an idea of how long the API has existed as well as its security properties. The documentation\u2019s remark",
       "published": "2026-02-26 08:00:00",
       "timestamp": 1772092800
-    },
-    {
-      "id": "908c06ada309f4314ba7d5520a2af500bd628e15",
-      "source": "Google Project Zero",
-      "source_category": "Research",
-      "title": "Bypassing Administrator Protection by Abusing UI Access",
-      "link": "https://projectzero.google/2026/02/windows-administrator-protection.html",
-      "summary": "In my last blog post I introduced the new Windows feature, Administrator Protection and how it aimed to create a secure boundary for UAC where one didn\u2019t exist. I described one of the ways I was able to bypass the feature before it was released. In total I found 9 bypasses during my research that have now all been fixed. In this blog post I wanted to describe the root cause of 5 of those 9 issues, specifically the implementation of UI Access, how this has been a long standing problem with UAC th",
-      "published": "2026-02-12 08:00:00",
-      "timestamp": 1770883200
     }
   ]
 }
