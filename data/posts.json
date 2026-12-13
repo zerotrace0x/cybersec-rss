@@ -1,6 +1,56 @@
 {
-  "generated_at": 1797072422,
+  "generated_at": 1797132192,
   "items": [
+    {
+      "id": "2ce1c3c0b2bfe6b93682ceb7f0638416bed772b4",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "EVE Online data breach exposes players' real-world identities",
+      "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+      "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
+      "published": "2026-12-12 17:50:56",
+      "timestamp": 1797097856
+    },
+    {
+      "id": "87c25d0065410664317270670c71feb691f00753",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
+      "published": "2026-12-12 15:16:54",
+      "timestamp": 1797088614
+    },
+    {
+      "id": "decb018dfd90a39a7bf09455cb9fd4b4a735102c",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+      "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+      "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]",
+      "published": "2026-12-12 14:10:19",
+      "timestamp": 1797084619
+    },
+    {
+      "id": "48d80c673818b8ee6df9bc697009cbb7028858ef",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+      "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+      "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the devices. Updates are available, and users at risk are advised to install them and then move their",
+      "published": "2026-12-12 11:48:35",
+      "timestamp": 1797076115
+    },
+    {
+      "id": "4a96e574b53041b6a90a95bfcb45f38351753495",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+      "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to it. The incident page still listed a full outage today, with no date for",
+      "published": "2026-12-12 10:53:27",
+      "timestamp": 1797072807
+    },
     {
       "id": "707305251cf3d6d3edb6220c935c8c5fb427902e",
       "source": "The Hacker News",
@@ -292,26 +342,6 @@
       "timestamp": 1796944551
     },
     {
-      "id": "173cb62f38342480ae7a55f1bbe9b0f786e9f87b",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
-      "summary": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]",
-      "published": "2026-12-10 22:37:40",
-      "timestamp": 1796942260
-    },
-    {
-      "id": "dce7ff2c102f7ca99c63db6abd558fe102ce01c5",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
-      "link": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
-      "summary": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers. [...]",
-      "published": "2026-12-10 21:38:10",
-      "timestamp": 1796938690
-    },
-    {
       "id": "bd7c665e8ccad0a1408c810e0a3be1ba9425ed08",
       "source": "Microsoft Security Blog",
       "source_category": "Blue Team",
@@ -320,16 +350,6 @@
       "summary": "How to operationalize Microsoft Perception in five steps: get ready, start with your SOC, expand into proactive protection, validate your first week, and measure impact. The post From first alert to verified outcome: How to operationalize Microsoft Perception appeared first on Microsoft Security Blog.",
       "published": "2026-12-10 20:37:18",
       "timestamp": 1796935038
-    },
-    {
-      "id": "54ab36f362e556dbaaef832f196e19c5ce7ab555",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
-      "summary": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
-      "published": "2026-12-10 20:18:19",
-      "timestamp": 1796933899
     },
     {
       "id": "59ca6728ee9210f59b9125c90d08ca021d64d0cd",
@@ -752,16 +772,6 @@
       "timestamp": 1796651070
     },
     {
-      "id": "6bb0577e45e98eab24d4570dc55fb105f3157e97",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-      "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-      "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maximum severity. \"Successful exploitation could allow an attacker to execute code on affected devices over a network.",
-      "published": "2026-12-07 12:56:26",
-      "timestamp": 1796648186
-    },
-    {
       "id": "b6485c098c5520891ed8ef86ecd69bcd4f321e06",
       "source": "CISA Alerts",
       "source_category": "Blue Team",
@@ -770,16 +780,6 @@
       "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk esta",
       "published": "2026-12-07 12:00:00",
       "timestamp": 1796644800
-    },
-    {
-      "id": "8dd7d00830a3aa4d35f73ae86d2e53626e51ddc0",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Poland\u2019s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
-      "link": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
-      "summary": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents, including himself and his family. \"Poland was ruled for years by an organized criminal group,\" Tusk wrote in an X post, referring to the Law and Justice (",
-      "published": "2026-12-07 11:39:40",
-      "timestamp": 1796643580
     },
     {
       "id": "e454f11ae64675765a572ee07e471a18820fc0a8",
