@@ -1,6 +1,116 @@
 {
-  "generated_at": 1797438143,
+  "generated_at": 1797464199,
   "items": [
+    {
+      "id": "e2f01403dd1f499bd189cffd1cdf92395c5e70d3",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+      "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+      "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+      "published": "2026-12-16 22:32:21",
+      "timestamp": 1797460341
+    },
+    {
+      "id": "399c6ad17a0e7198cf128c0cccaf6b61f1cc17de",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Hostelworld data breach exposes guest bookings, contact details",
+      "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+      "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+      "published": "2026-12-16 21:37:40",
+      "timestamp": 1797457060
+    },
+    {
+      "id": "cc9eb5ad08e652d869474faec333fb23c02bad51",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Resy dining reservation service taken offline after security incident",
+      "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+      "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
+      "published": "2026-12-16 20:46:03",
+      "timestamp": 1797453963
+    },
+    {
+      "id": "d79a23584fad85e0f76eb826f26381a27fc04d3e",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+      "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
+      "published": "2026-12-16 20:42:34",
+      "timestamp": 1797453754
+    },
+    {
+      "id": "2fcda3a0ae0510cc3ccd1b2fc5f15c63f10b8db0",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+      "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+      "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the kernel that handles TLS encryption for programs. Its vulnerable code dates back to",
+      "published": "2026-12-16 19:26:51",
+      "timestamp": 1797449211
+    },
+    {
+      "id": "5a93b5faa431a524b25e4f0c9230726e5013ed7b",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+      "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
+      "published": "2026-12-16 19:04:36",
+      "timestamp": 1797447876
+    },
+    {
+      "id": "4bebd91d63d113256d21c6ccdf0e872c84fd775a",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+      "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+      "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, which runs when remote-access VPN is turned on. The company said it learned of the attacks in",
+      "published": "2026-12-16 18:49:03",
+      "timestamp": 1797446943
+    },
+    {
+      "id": "255cb8f27dd554a757b15887402b85bf15eb496a",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+      "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+      "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
+      "published": "2026-12-16 18:15:05",
+      "timestamp": 1797444905
+    },
+    {
+      "id": "dd0d2f1a2cc09e5b238b2556b58a2ee69925cacc",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+      "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+      "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said it sends commands to the malware itself, over connections it has rerouted to its own servers, and the malware draws the warning on the",
+      "published": "2026-12-16 17:00:55",
+      "timestamp": 1797440455
+    },
+    {
+      "id": "aa4616e380dfaee0e8982dce5692197f7c4c48fb",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+      "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+      "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the maintainers do not believe users need to take any action. The project's own checks have turned up no tampered artifacts",
+      "published": "2026-12-16 16:56:17",
+      "timestamp": 1797440177
+    },
+    {
+      "id": "336d6643a8eb2d1075927fdbbccc9385c446dccc",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+      "link": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+      "summary": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
+      "published": "2026-12-16 16:46:07",
+      "timestamp": 1797439567
+    },
     {
       "id": "db0f31f3fdcc2ef701193b09dc736b89e89cf894",
       "source": "BleepingComputer",
@@ -10,6 +120,16 @@
       "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
       "published": "2026-12-16 15:28:51",
       "timestamp": 1797434931
+    },
+    {
+      "id": "39f41650bbe555de5c05e84f48d56e9fc8f85a00",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+      "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+      "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026. \"The stager fingerprints the host and waits as the server holds it in 'pending,' and",
+      "published": "2026-12-16 15:16:11",
+      "timestamp": 1797434171
     },
     {
       "id": "0bed64500ecf1e81b3cd9d7baa90678d27cf0ef3",
@@ -37,9 +157,19 @@
       "source_category": "General",
       "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
       "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-      "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages. Whether the attacker obtained any secret is unresolved. No tampered software release has turned",
+      "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16. Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages. The attacker did obtain secrets. In a statement",
       "published": "2026-12-16 12:54:08",
       "timestamp": 1797425648
+    },
+    {
+      "id": "7016b24600b4c4183afe27ad65be2ea9abacca03",
+      "source": "CISA Alerts",
+      "source_category": "Blue Team",
+      "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+      "summary": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2022-32793 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2023-45648 Apache Tomcat Improper Input Validation Vulnerability CVE-2024-3157 Google Chromium Out-of-Bounds Write Vulnerability CVE-2024-2",
+      "published": "2026-12-16 12:00:00",
+      "timestamp": 1797422400
     },
     {
       "id": "ff586f433ab45647fccae4af4af1a46be4e29bb7",
@@ -162,16 +292,6 @@
       "timestamp": 1797368032
     },
     {
-      "id": "c1241f77a4087da751602a40e84cda5fb6c63b7c",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-      "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
-      "published": "2026-12-15 20:00:03",
-      "timestamp": 1797364803
-    },
-    {
       "id": "79859df01c5e42f4b1a37ed7861fbfbce9ff22b5",
       "source": "Microsoft Security Blog",
       "source_category": "Blue Team",
@@ -192,16 +312,6 @@
       "timestamp": 1797351763
     },
     {
-      "id": "1b186c0bef0e2edcacb0ba7cbe8fe248e14c1edc",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
-      "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
-      "published": "2026-12-15 16:18:25",
-      "timestamp": 1797351505
-    },
-    {
       "id": "54400b9dc754b500c3ea763145f4462af6ce3988",
       "source": "The Hacker News",
       "source_category": "General",
@@ -210,26 +320,6 @@
       "summary": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week. Those keys held about 102.83 BTC in August, and each key alone is sufficient to move any Bitcoin it holds. The researchers never used the keys, and they are not publishing them or the addresses they",
       "published": "2026-12-15 16:10:25",
       "timestamp": 1797351025
-    },
-    {
-      "id": "ef8d3ff7a05372cba9261498dff86d1cba6b4a5d",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Trend Micro discloses data breach after NemesIIS attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-      "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
-      "published": "2026-12-15 16:00:30",
-      "timestamp": 1797350430
-    },
-    {
-      "id": "ac5e017c686c5148545b7d51994219e096bd354d",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Cloud security: Credentials can be rotated, but trust can't",
-      "link": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
-      "summary": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organizations can investigate, restrict, and revoke federated trust relationships. [...]",
-      "published": "2026-12-15 15:01:11",
-      "timestamp": 1797346871
     },
     {
       "id": "6df0223c3027794a535ef98b384aed7392713350",
@@ -272,16 +362,6 @@
       "timestamp": 1797336000
     },
     {
-      "id": "5d7d7c81a2d3359370fe251fdbaf1863fd1744d5",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Woolworths reports $180 million sales loss after cyberattacks",
-      "link": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
-      "summary": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
-      "published": "2026-12-15 11:14:19",
-      "timestamp": 1797333259
-    },
-    {
       "id": "5bca113a0e38eecd91531942550ebaef894d1857",
       "source": "The Hacker News",
       "source_category": "General",
@@ -292,16 +372,6 @@
       "timestamp": 1797332400
     },
     {
-      "id": "a9cd1232dab8fbaf1b08ad19822a3d7c0bf9325c",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
-      "summary": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]",
-      "published": "2026-12-15 09:54:27",
-      "timestamp": 1797328467
-    },
-    {
       "id": "a927ca9b4464c95693bcb3737d8f1c63c31385ea",
       "source": "The Hacker News",
       "source_category": "General",
@@ -310,16 +380,6 @@
       "summary": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows unauthenticated remote code execution. \"Named NemesIIS Autohunt by its authors, the worm is designed to discover,",
       "published": "2026-12-15 09:27:30",
       "timestamp": 1797326850
-    },
-    {
-      "id": "649af34d4e7ceeffd80217cb2138d9901eb42422",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
-      "summary": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
-      "published": "2026-12-15 08:55:30",
-      "timestamp": 1797324930
     },
     {
       "id": "826218ac71e332344b804ca1758dd68dc2450d9b",
@@ -702,26 +762,6 @@
       "timestamp": 1796924598
     },
     {
-      "id": "1d7ab702447dba7795b9267c5cef8b08fe086956",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
-      "link": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
-      "summary": "Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday. His exploits did not need a user namespace, a kernel feature that defenders often restrict to make this kind of attack harder. Fixes for both are already in the main Linux branches. The flaws sit in how the kernel handles network",
-      "published": "2026-12-10 16:23:21",
-      "timestamp": 1796919801
-    },
-    {
-      "id": "83be693656e32ad15432621b2947f4e70fef5f56",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
-      "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
-      "summary": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. The vulnerability, tracked as CVE-2026-142748 (CVSS score: 9.8), was discovered by Searchlight Cyber researcher Adam Kues in the ASP.NET Framework and Microsoft's Internet Information Services (IIS) web server. It was",
-      "published": "2026-12-10 14:00:57",
-      "timestamp": 1796911257
-    },
-    {
       "id": "9e2f8f191a3e9719f12c1aa10587774caa94f71a",
       "source": "CISA Alerts",
       "source_category": "Blue Team",
@@ -742,26 +782,6 @@
       "timestamp": 1796904000
     },
     {
-      "id": "b14f5329a6c8fea7b68119b5ea8d5849732e3d2b",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "The Hacker's Toolkit Is Already on Your Endpoints \u2014 This Webinar Shows How to Spot It",
-      "link": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
-      "summary": "Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators. But this time, it could be an attacker. How would your team tell the difference? In Bitdefender's 2025 analysis of 700,000 incidents, living-off-the-land (LOTL) binaries appeared in 84% of attacks. Yet malicious activity represents only a tiny fraction of everyday",
-      "published": "2026-12-10 11:19:29",
-      "timestamp": 1796901569
-    },
-    {
-      "id": "c9d3ce714f11015d395aff26d0ff1e37023acbc0",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
-      "link": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
-      "summary": "Microsoft ha\u0219 disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent. \"The campaign uses a fake CAPTCHA to instruct targets to paste a PowerShell command into the Windows Run dialog box,\" the tech giant said. \"The command downloads an installer that adds a malicious PDF",
-      "published": "2026-12-10 10:45:54",
-      "timestamp": 1796899554
-    },
-    {
       "id": "e666775dad5e6a791a80247c333bae3b8f9ae4e6",
       "source": "Google Project Zero",
       "source_category": "Research",
@@ -770,16 +790,6 @@
       "summary": "Some of the most ubiquitous attack surfaces are in complex low-level binary parsers - like compression libraries and media decoders - that are tedious to manually audit and test. Over the past few years, I have spent a lot of time manually auditing and using LLMs to audit these codebases. With both of these methods, I noticed that verifying assumptions I had about the codebase (by writing tests or proofs of concept) took an unreasonable amount of time and oftentimes in deep code paths LLMs have ",
       "published": "2026-12-10 08:00:00",
       "timestamp": 1796889600
-    },
-    {
-      "id": "42d1bd8b498aa3dbdfeb2ddc9c90cca476c67cff",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
-      "link": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
-      "summary": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. Only servers that have HTTP/2 turned on and that perform reverse DNS lookups of a client's address are affected. Version 2.4.72, released yesterday, fixes the flaw. The Apache Software Foundation",
-      "published": "2026-12-10 07:27:01",
-      "timestamp": 1796887621
     },
     {
       "id": "02e14c19329832db3ff09c87c0a2c7824e37a021",
@@ -1180,16 +1190,6 @@
       "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog and updated the PHP Alert, Critical Vulnerabilities in PHP Require Immediate Patching: CVE-2026-109618 \u2013 PHP Memory Corruption Vulnerability CVE-2026-109619 \u2013 PHP Stale Internal Request-State Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Secur",
       "published": "2026-10-26 12:00:00",
       "timestamp": 1793016000
-    },
-    {
-      "id": "1e8a37165f94e07c1fb1bd857a80eca5f4b002d6",
-      "source": "CISA Alerts",
-      "source_category": "Blue Team",
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "link": "https://www.cisa.gov/news-events/alerts/2026/10/23/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-114625 Arista VeloCloud Orchestrator SQL Injection Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilia",
-      "published": "2026-10-23 12:00:00",
-      "timestamp": 1792756800
     },
     {
       "id": "6fc2cf657e4a8ae68a6337eb0977443110441658",
