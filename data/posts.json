@@ -1,6 +1,146 @@
 {
-  "generated_at": 1797508700,
+  "generated_at": 1797528838,
   "items": [
+    {
+      "id": "332b0cf8358d3b052ac3e16011079de680506327",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Germany sends Android device alerts to Keenadu malware victims",
+      "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+      "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
+      "published": "2026-12-17 17:32:37",
+      "timestamp": 1797528757
+    },
+    {
+      "id": "9a253d4949203afd1497ba208991c3fcab7be4e4",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+      "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+      "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
+      "published": "2026-12-17 16:38:25",
+      "timestamp": 1797525505
+    },
+    {
+      "id": "1c74943f70703f39dfe2c2a6bcc3d69deb178927",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "FTC seeks $1 billion Google settlement over children\u2019s Gemini privacy",
+      "link": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+      "summary": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
+      "published": "2026-12-17 15:29:51",
+      "timestamp": 1797521391
+    },
+    {
+      "id": "454237a1d777b5c6c675b4d275e24ffaadd6faee",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+      "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+      "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]",
+      "published": "2026-12-17 15:01:11",
+      "timestamp": 1797519671
+    },
+    {
+      "id": "a36252a55c1f476d3514df3db246109bbf0198d9",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+      "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+      "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today. Where a server's setup allows it, each of the two lets an attacker without an account crash a worker process, and command execution has been",
+      "published": "2026-12-17 14:55:00",
+      "timestamp": 1797519300
+    },
+    {
+      "id": "c47dc5fe7e02f2c7f1b4a00e52e4c40129a8f4b2",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+      "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+      "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction. At the heart of the attack lie AI agent skills,",
+      "published": "2026-12-17 14:49:19",
+      "timestamp": 1797518959
+    },
+    {
+      "id": "225ae84ad0716259a1409cbeaa30e14908ecad7f",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+      "summary": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
+      "published": "2026-12-17 14:27:54",
+      "timestamp": 1797517674
+    },
+    {
+      "id": "747f85d3b715a517936563e827150ddfe580d748",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+      "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+      "summary": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also cannot crack a real key faster than existing attacks, which are themselves far out of reach. Ethereum's developers are",
+      "published": "2026-12-17 14:24:20",
+      "timestamp": 1797517460
+    },
+    {
+      "id": "61abb021973754d9bcb354716a45164923b34ea6",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+      "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+      "summary": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru, and say Tencent fixed the underlying flaws in October. Candiru is an Israeli company that sells",
+      "published": "2026-12-17 13:51:19",
+      "timestamp": 1797515479
+    },
+    {
+      "id": "8fd23aa9027cd06605b0a097ac85c9a3cc9f9b9a",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "TikTok fined $2 bilion in Europe over addictive design",
+      "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+      "summary": "The European Commission has fined TikTok a record \u20ac1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]",
+      "published": "2026-12-17 13:24:48",
+      "timestamp": 1797513888
+    },
+    {
+      "id": "286a5a97652c9ac5a1217a73c4cf9c168b034feb",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+      "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+      "summary": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery and Bootstrap,\" Reflectiz security researcher Or Sahar said. \"The loader opens a WebRTC data channel on UDP port 40000 and runs code it receives with eval.",
+      "published": "2026-12-17 12:57:41",
+      "timestamp": 1797512261
+    },
+    {
+      "id": "02d37602334bf191c775977643609b6cf5a7c2c9",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+      "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+      "summary": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven\u2019t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents numerous areas of opportunities. On December 9, CISA added six vulnerabilities to its Known Exploited Vulnerabilities Catalog based on evidence of",
+      "published": "2026-12-17 12:40:00",
+      "timestamp": 1797511200
+    },
+    {
+      "id": "d59dbd600d6aed8e2894498b99841524621beb6a",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+      "summary": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
+      "published": "2026-12-17 12:21:42",
+      "timestamp": 1797510102
+    },
+    {
+      "id": "cac7fe76c72dc9917c43f57a94a2370d0bc42b03",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+      "link": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+      "summary": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlement is the largest amount ever obtained for a violation of the Children's Online Privacy Protection Rule. The agency said Google violated privacy laws for children by enabling",
+      "published": "2026-12-17 11:30:39",
+      "timestamp": 1797507039
+    },
     {
       "id": "e317a96d4409a96595b3918f96531b34b3c91a8d",
       "source": "BleepingComputer",
@@ -27,7 +167,7 @@
       "source_category": "General",
       "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
       "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-      "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. \"These releases are part of PHP's regular four-week release cycle and will address security vulnerabilities affecting all supported PHP versions,\" the",
+      "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. UPDATE: PHP patches 15 security flaws, including 5 critical RCEs \u2014 two of which have gone unfixed for over 20 years. \"These releases are part of PHP's",
       "published": "2026-12-17 08:47:35",
       "timestamp": 1797497255
     },
@@ -162,16 +302,6 @@
       "timestamp": 1797446943
     },
     {
-      "id": "255cb8f27dd554a757b15887402b85bf15eb496a",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-      "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-      "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
-      "published": "2026-12-16 18:15:05",
-      "timestamp": 1797444905
-    },
-    {
       "id": "dd0d2f1a2cc09e5b238b2556b58a2ee69925cacc",
       "source": "The Hacker News",
       "source_category": "General",
@@ -192,26 +322,6 @@
       "timestamp": 1797440177
     },
     {
-      "id": "336d6643a8eb2d1075927fdbbccc9385c446dccc",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
-      "link": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
-      "summary": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
-      "published": "2026-12-16 16:46:07",
-      "timestamp": 1797439567
-    },
-    {
-      "id": "db0f31f3fdcc2ef701193b09dc736b89e89cf894",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
-      "published": "2026-12-16 15:28:51",
-      "timestamp": 1797434931
-    },
-    {
       "id": "39f41650bbe555de5c05e84f48d56e9fc8f85a00",
       "source": "The Hacker News",
       "source_category": "General",
@@ -220,26 +330,6 @@
       "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026. \"The stager fingerprints the host and waits as the server holds it in 'pending,' and",
       "published": "2026-12-16 15:16:11",
       "timestamp": 1797434171
-    },
-    {
-      "id": "0bed64500ecf1e81b3cd9d7baa90678d27cf0ef3",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "The Real Challenge Isn\u2019t the Deadline; It\u2019s Knowing Your Exposure",
-      "link": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
-      "summary": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remediation. [...]",
-      "published": "2026-12-16 15:00:10",
-      "timestamp": 1797433210
-    },
-    {
-      "id": "1d8668b5e50143c7846e4c0008f64bd21718320f",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Webinar: How browser-based attacks bypass traditional security defenses",
-      "link": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
-      "summary": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [...]",
-      "published": "2026-12-16 13:01:09",
-      "timestamp": 1797426069
     },
     {
       "id": "845811c22494434b47d8dde8831dff8b9e8acf20",
@@ -282,16 +372,6 @@
       "timestamp": 1797420274
     },
     {
-      "id": "f93faea0aa16c27dfc8c38e3d93af161da5ae017",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Microsoft fixes Windows Hello issues caused by December updates",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
-      "summary": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
-      "published": "2026-12-16 10:54:04",
-      "timestamp": 1797418444
-    },
-    {
       "id": "53f2fc8a21bf68cde1c36228a4d023875893ce21",
       "source": "The Hacker News",
       "source_category": "General",
@@ -300,16 +380,6 @@
       "summary": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS ABAP and ABAP Platform. It was patched by SAP last month. \"SAP NetWeaver AS ABAP and ABAP",
       "published": "2026-12-16 10:24:02",
       "timestamp": 1797416642
-    },
-    {
-      "id": "bb552598973a21703f7b4b2d9439af5e66c0714d",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Allstate blames service disruptions on AI-driven cyberattacks",
-      "link": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
-      "summary": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
-      "published": "2026-12-16 09:34:00",
-      "timestamp": 1797413640
     },
     {
       "id": "675cbd56f83fb6a5fc955318721e632036e0b2de",
@@ -662,16 +732,6 @@
       "timestamp": 1797007297
     },
     {
-      "id": "be792491537787b76cc8b8aa95a23d0ffd98e6bb",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-      "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
-      "summary": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots. The vulnerability is a high-severity out-of-bounds read in the Windows HTTP.sys driver that could be exploited to leak the contents",
-      "published": "2026-12-11 13:37:18",
-      "timestamp": 1796996238
-    },
-    {
       "id": "24271b24e9cc565a95e95ffac278db3713a1d9b0",
       "source": "Krebs on Security",
       "source_category": "General",
@@ -682,26 +742,6 @@
       "timestamp": 1796994454
     },
     {
-      "id": "66b4f15d11da271d671197df9512d9eb357da101",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
-      "link": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
-      "summary": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed an order for 1 cent, and the store confirmed it. The investigation was part of a 202-minute assessment by Pentera",
-      "published": "2026-12-11 12:40:00",
-      "timestamp": 1796992800
-    },
-    {
-      "id": "9b26cb799b26cc754efcb505aa40a5378b14904b",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-      "link": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-      "summary": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported. Affected customers were notified yesterday, when the Microsoft-owned developer platform published the findings of its completed review. That information sat in the company's",
-      "published": "2026-12-11 12:00:03",
-      "timestamp": 1796990403
-    },
-    {
       "id": "32869bd2c3a38c9f66dcb0d0d3fdc45ea1e70ec7",
       "source": "CISA Alerts",
       "source_category": "Blue Team",
@@ -710,46 +750,6 @@
       "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-140097 Vite Improper Encoding or Escaping of Output Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civili",
       "published": "2026-12-11 12:00:00",
       "timestamp": 1796990400
-    },
-    {
-      "id": "7ec9130a0f12a0dbae966117527e8f049880c7df",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-      "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
-      "summary": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intelligence Group (GTIG) and Mandiant, which attributed the group to multiple months-long intrusions targeting",
-      "published": "2026-12-11 09:19:37",
-      "timestamp": 1796980777
-    },
-    {
-      "id": "95481ee1467510d341cd790a9b2d826503e4f84b",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
-      "link": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
-      "summary": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product itself, and one of its instructions sends agents to a file on gitlab.com that the company can change at any time. An agent that reads an issue on an organization's own server and follows that link",
-      "published": "2026-12-11 08:13:21",
-      "timestamp": 1796976801
-    },
-    {
-      "id": "cbcf2fc534f4a1e59e9610f33a1332a1b2a18efe",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
-      "link": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
-      "summary": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yesterday. Some functions of the spyware, including message theft, were designed to survive restarts and iOS updates. The lab has not attributed the attacks to any customer of the",
-      "published": "2026-12-11 07:19:57",
-      "timestamp": 1796973597
-    },
-    {
-      "id": "f5b013229e4ba3c4db1d4b9b9ee45a0cfe340749",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
-      "link": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
-      "summary": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure development lifecycle by integrating advanced, AI-assisted code analysis to proactively identify and remediate potential",
-      "published": "2026-12-11 07:06:30",
-      "timestamp": 1796972790
     },
     {
       "id": "bd7c665e8ccad0a1408c810e0a3be1ba9425ed08",
