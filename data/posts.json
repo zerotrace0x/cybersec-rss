@@ -1,6 +1,46 @@
 {
-  "generated_at": 1797528838,
+  "generated_at": 1797543205,
   "items": [
+    {
+      "id": "4b8d418f66d08e986004b44a945b5b9c8e8f81e5",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Booking.com warns of third-party breach exposing ID verification data",
+      "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+      "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+      "published": "2026-12-17 20:19:23",
+      "timestamp": 1797538763
+    },
+    {
+      "id": "6310f4d2b82bb734e86c8bd9574b80c18e651ef6",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+      "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+      "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart",
+      "published": "2026-12-17 19:48:21",
+      "timestamp": 1797536901
+    },
+    {
+      "id": "9308ee719d87bc4f981fc94ad3e68ef1d514f70b",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Redis suffers security breach exposing customer database backups",
+      "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+      "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+      "published": "2026-12-17 19:24:00",
+      "timestamp": 1797535440
+    },
+    {
+      "id": "2511f99744cbe392839ac1d0692c49e762604006",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+      "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+      "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What's interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off.",
+      "published": "2026-12-17 18:55:47",
+      "timestamp": 1797533747
+    },
     {
       "id": "332b0cf8358d3b052ac3e16011079de680506327",
       "source": "BleepingComputer",
@@ -130,6 +170,16 @@
       "summary": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
       "published": "2026-12-17 12:21:42",
       "timestamp": 1797510102
+    },
+    {
+      "id": "88d0948bbbc738fb104600fcac3ed04cf069dcc9",
+      "source": "CISA Alerts",
+      "source_category": "Blue Team",
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability CVE-2026-151754 Barracuda Email Security Gateway OS Command Injection Vulnerability CVE-2026-154269 Drupal Core Missing Authorization Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federa",
+      "published": "2026-12-17 12:00:00",
+      "timestamp": 1797508800
     },
     {
       "id": "cac7fe76c72dc9917c43f57a94a2370d0bc42b03",
@@ -262,16 +312,6 @@
       "timestamp": 1797453963
     },
     {
-      "id": "d79a23584fad85e0f76eb826f26381a27fc04d3e",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-      "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
-      "published": "2026-12-16 20:42:34",
-      "timestamp": 1797453754
-    },
-    {
       "id": "2fcda3a0ae0510cc3ccd1b2fc5f15c63f10b8db0",
       "source": "The Hacker News",
       "source_category": "General",
@@ -280,16 +320,6 @@
       "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the kernel that handles TLS encryption for programs. Its vulnerable code dates back to",
       "published": "2026-12-16 19:26:51",
       "timestamp": 1797449211
-    },
-    {
-      "id": "5a93b5faa431a524b25e4f0c9230726e5013ed7b",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-      "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
-      "published": "2026-12-16 19:04:36",
-      "timestamp": 1797447876
     },
     {
       "id": "4bebd91d63d113256d21c6ccdf0e872c84fd775a",
@@ -682,16 +712,6 @@
       "timestamp": 1797070206
     },
     {
-      "id": "3d5a16380835aa77bcfb8d88652bb422dfa96ec3",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-      "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
-      "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file. The company's threat",
-      "published": "2026-12-12 09:44:28",
-      "timestamp": 1797068668
-    },
-    {
       "id": "111cc3cfbcb3b30f2000a7a3f8bf2fa86e3623ee",
       "source": "Microsoft Security Blog",
       "source_category": "Blue Team",
@@ -720,16 +740,6 @@
       "summary": "To support their objective of gaining long-term access to target systems for intelligence collection, Russian state actor Secret Blizzard extensively uses sophisticated custom .NET-based espionage frameworks that incorporate modular architectures, layered communications, and custom obfuscation to maintain persistence and increase the complexity of analysis and detection. The post ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard\u2019s .NET arsenal appeared first on Microsoft Security B",
       "published": "2026-12-11 17:00:00",
       "timestamp": 1797008400
-    },
-    {
-      "id": "2f47c64bb4b0b2cd8a40d55e61af8f6b04105b79",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
-      "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. The vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve",
-      "published": "2026-12-11 16:41:37",
-      "timestamp": 1797007297
     },
     {
       "id": "24271b24e9cc565a95e95ffac278db3713a1d9b0",
@@ -837,7 +847,7 @@
       "source_category": "Blue Team",
       "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
       "link": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-80325 Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability CVE-2026-80326 Ping Identity PingIDM Improper Preservation of Permissions Vulnerability CVE-2026-139934 Microsoft Azure API Management Incorrect Authorization Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actor",
+      "summary": "Updated December 17, 2026 Following further review and coordination with government and private sector partners, CISA has determined that there is insufficient evidence to support the continued inclusion of CVE-2026-80325 and CVE-2026-80326 in the Known Exploited Vulnerabilities (KEV) Catalog. Accordingly, CISA has removed these vulnerabilities from the Catalog. CISA remains committed to working with its partners to ensure the accuracy and integrity of the KEV Catalog. End of Update CISA has add",
       "published": "2026-12-04 12:00:00",
       "timestamp": 1796385600
     },
@@ -1180,16 +1190,6 @@
       "summary": "Summary Project Zero compared two automated tools used by Google to find vulnerabilities in Chrome\u2019s JavaScript engine, V8, on a regular basis. Fuzzilli is a generative JavaScript engine fuzzer and BigSleep is an LLM-based bug finding system. In the past six months, BigSleep found more vulnerabilities than Fuzzilli (45 versus 37) with a 25% overlap in the specific bugs reported. Since this comparison methodology has a tendency to underestimate overlap, we also performed dedicated experiments to ",
       "published": "2026-10-27 07:00:00",
       "timestamp": 1793084400
-    },
-    {
-      "id": "8d4b9c490ba449ed6b9efff5282ae61ca2f1a423",
-      "source": "CISA Alerts",
-      "source_category": "Blue Team",
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "link": "https://www.cisa.gov/news-events/alerts/2026/10/26/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog and updated the PHP Alert, Critical Vulnerabilities in PHP Require Immediate Patching: CVE-2026-109618 \u2013 PHP Memory Corruption Vulnerability CVE-2026-109619 \u2013 PHP Stale Internal Request-State Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Secur",
-      "published": "2026-10-26 12:00:00",
-      "timestamp": 1793016000
     },
     {
       "id": "6fc2cf657e4a8ae68a6337eb0977443110441658",
