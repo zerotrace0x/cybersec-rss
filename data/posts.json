@@ -1,6 +1,96 @@
 {
-  "generated_at": 1797584179,
+  "generated_at": 1797607739,
   "items": [
+    {
+      "id": "6a03e1f49404a205dd254e75a2b6d6e264d62dcb",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+      "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+      "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot behavior. [...]",
+      "published": "2026-12-18 15:00:10",
+      "timestamp": 1797606010
+    },
+    {
+      "id": "fe53b7ffd2ab2ba2ccd97f3349afe6576ef09c71",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+      "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an open-source AI gateway that sits between a company's applications and its AI model providers, holding the keys for those",
+      "published": "2026-12-18 12:02:23",
+      "timestamp": 1797595343
+    },
+    {
+      "id": "9fe8dc18f5bb42d063394cd29a512bb132130395",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+      "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+      "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First signs of the activity were recorded in July 2026. \"The July and December infrastructure point to the",
+      "published": "2026-12-18 11:37:38",
+      "timestamp": 1797593858
+    },
+    {
+      "id": "bd508b6f87642a41713faa44292765e85d2351dc",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+      "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+      "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same standard yet. Most went into production configured, switched on, and reported as done, without facing a real prompt injection or jailbreak. And",
+      "published": "2026-12-18 11:25:19",
+      "timestamp": 1797593119
+    },
+    {
+      "id": "0b8cf963f3e3c68d35bf5129eadf14409925f5dc",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+      "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
+      "published": "2026-12-18 11:24:48",
+      "timestamp": 1797593088
+    },
+    {
+      "id": "9e689bdddfcc52aa568c5339cc052cc313024ef5",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+      "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+      "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip IP-based access rules in some 10.2.x configurations. The fixes are in versions 9.2.17 and 10.2.2, released on",
+      "published": "2026-12-18 11:13:35",
+      "timestamp": 1797592415
+    },
+    {
+      "id": "48a1170381fc789fbe1314df67c5e19096d83d68",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+      "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+      "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
+      "published": "2026-12-18 10:20:40",
+      "timestamp": 1797589240
+    },
+    {
+      "id": "8f19832eaf940580a534a329fe04a29ddc8006a1",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+      "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
+      "published": "2026-12-18 09:16:32",
+      "timestamp": 1797585392
+    },
+    {
+      "id": "7e18580832dd7f59eb6308c4d4937f66427e6a64",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+      "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The first vulnerability is CVE-2026-133146 (CVSS score: 9.5), an incomplete list of disallowed inputs vulnerability in",
+      "published": "2026-12-18 08:56:08",
+      "timestamp": 1797584168
+    },
     {
       "id": "9f31de54fbc6facb1af904ee0570b43d6a7f6e19",
       "source": "BleepingComputer",
@@ -55,9 +145,9 @@
       "id": "e206e2d8ff6f75a9f551c745461574a8be63a2df",
       "source": "The Hacker News",
       "source_category": "General",
-      "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+      "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
       "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-      "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed below - CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA device",
+      "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed below - CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA",
       "published": "2026-12-18 05:18:19",
       "timestamp": 1797571099
     },
@@ -272,16 +362,6 @@
       "timestamp": 1797506386
     },
     {
-      "id": "d27da32da80eb9126eed72e08070d46948460b1d",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "New GhostBroker Android malware uses 133 exploits to root devices",
-      "link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
-      "summary": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
-      "published": "2026-12-17 10:00:00",
-      "timestamp": 1797501600
-    },
-    {
       "id": "be07571d512c3711144fb2887c4a231245aff49c",
       "source": "The Hacker News",
       "source_category": "General",
@@ -340,36 +420,6 @@
       "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to bypass authentication and execute any requests as an administrator. Patches for the vulnerability",
       "published": "2026-12-17 05:16:22",
       "timestamp": 1797484582
-    },
-    {
-      "id": "f677b2546ebbe463a46340c64ab85098edbe6426",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-      "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-      "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
-      "published": "2026-12-17 01:34:34",
-      "timestamp": 1797471274
-    },
-    {
-      "id": "e2f01403dd1f499bd189cffd1cdf92395c5e70d3",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-      "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-      "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
-      "published": "2026-12-16 22:32:21",
-      "timestamp": 1797460341
-    },
-    {
-      "id": "399c6ad17a0e7198cf128c0cccaf6b61f1cc17de",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Hostelworld data breach exposes guest bookings, contact details",
-      "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-      "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
-      "published": "2026-12-16 21:37:40",
-      "timestamp": 1797457060
     },
     {
       "id": "2fcda3a0ae0510cc3ccd1b2fc5f15c63f10b8db0",
@@ -670,56 +720,6 @@
       "summary": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\" is a Python package that allows AI assistants to directly interact with Zotero, a reference management application designed for collecting, organizing, and citing research",
       "published": "2026-12-14 13:16:08",
       "timestamp": 1797254168
-    },
-    {
-      "id": "a4e0ec5a5ff4a14c91fd8f9cd14d81144f03c751",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
-      "link": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
-      "summary": "CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed like any other privileged identity. A typical deployment job might retrieve a cloud credential, publish a container image and update a production service. If a third-party component",
-      "published": "2026-12-14 11:40:03",
-      "timestamp": 1797248403
-    },
-    {
-      "id": "99750ebfdc47c809ac8fe3bca7e55037718fbcce",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
-      "link": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
-      "summary": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The malware gave a potential attacker a way into an affected computer, and the company cannot confirm whether anyone used it. Genuine and tampered packages carried the same version number, 4.38.2, so",
-      "published": "2026-12-14 10:59:08",
-      "timestamp": 1797245948
-    },
-    {
-      "id": "1615c6bac7b3caea0d18c6a5d4a11bb0e2ddddae",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
-      "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
-      "summary": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Services (IIS), known as NemesIIS and IIS2Bleed, respectively. \"In light of the recently disclosed NemesIIS vulnerability (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705)",
-      "published": "2026-12-14 10:03:00",
-      "timestamp": 1797242580
-    },
-    {
-      "id": "6d47bd35acc554d7f264e0c9106020b0594ad79a",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
-      "link": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
-      "summary": "The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027. \"Effective 1 January 2027, the app providers are required to create new user accounts only with SIM binding and to carry out SIM binding for user accounts already existing on 31 December 2026 in an automated manner",
-      "published": "2026-12-14 09:28:23",
-      "timestamp": 1797240503
-    },
-    {
-      "id": "7753282a2e901bce4c18cf0b25cd26899578ee07",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
-      "link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
-      "summary": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI. The activity has been found to weaponize CVE-2026-140097 (CVSS score: 9.1), a critical improper escaping vulnerability",
-      "published": "2026-12-14 07:57:25",
-      "timestamp": 1797235045
     },
     {
       "id": "111cc3cfbcb3b30f2000a7a3f8bf2fa86e3623ee",
