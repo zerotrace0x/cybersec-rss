@@ -1,6 +1,36 @@
 {
-  "generated_at": 1797648598,
+  "generated_at": 1797669844,
   "items": [
+    {
+      "id": "18ff6ca1d4a3964de7a6326f9454406bc85c6d6d",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+      "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+      "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A kernel fix has been available since October. Horn ran the test on a modified kernel that widened the",
+      "published": "2026-12-19 07:23:54",
+      "timestamp": 1797665034
+    },
+    {
+      "id": "7ebb45cc9495fb8aff5156b98682519735a6d215",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+      "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+      "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations,\" the social media giant said. The company has described Interests as",
+      "published": "2026-12-19 06:57:04",
+      "timestamp": 1797663424
+    },
+    {
+      "id": "26a9e47dc5206b21545dca30937495ae54492c43",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation. The pair of vulnerabilities affects the Acronis Backup plugin for cPanel and WHM for Linux",
+      "published": "2026-12-19 06:49:06",
+      "timestamp": 1797662946
+    },
     {
       "id": "cc4711f2b4188c56565638976697fb53b08279ab",
       "source": "BleepingComputer",
@@ -247,7 +277,7 @@
       "source_category": "General",
       "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
       "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-      "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed below - CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA",
+      "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. Four of the 13 vulnerabilities can lead to code execution on the system running the affected VMware software CVE-2026-149556 (CVSS score:",
       "published": "2026-12-18 05:18:19",
       "timestamp": 1797571099
     },
@@ -730,36 +760,6 @@
       "summary": "Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender. The post Agentic offensive framework used in software supply chain attack affecting hundreds appeared first on Microsoft Security Blog.",
       "published": "2026-12-14 18:45:07",
       "timestamp": 1797273907
-    },
-    {
-      "id": "078aa2928b80e4e99bd53b4149f3196fe4643cad",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
-      "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
-      "summary": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in a months-long malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. The campaign, which started in October 2026, has been codenamed SoftSeal by Guardio. The activity is estimated to have sent tens of millions of",
-      "published": "2026-12-14 17:01:55",
-      "timestamp": 1797267715
-    },
-    {
-      "id": "48cd1ceb51abc313db4735fb41488a4863ef0420",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Police Seize Over 300 Servers and Domains, \u20ac3 Million in Akira Ransomware Takedown",
-      "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-      "summary": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, carried out on December 9, 2026, also led to the arrest of a 25-year-old Ukrainian citizen in Romania in connection with operating a",
-      "published": "2026-12-14 16:52:05",
-      "timestamp": 1797267125
-    },
-    {
-      "id": "f721e6571bb7e56bc266da1c18a314b7f5e7269a",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
-      "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
-      "summary": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin\u2019s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user\u2019s computer. Some hardware wallets had been tampered with before buyers even opened the box. And attackers used a company\u2019s own bots to",
-      "published": "2026-12-14 15:37:39",
-      "timestamp": 1797262659
     },
     {
       "id": "111cc3cfbcb3b30f2000a7a3f8bf2fa86e3623ee",
