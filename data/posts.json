@@ -1,6 +1,76 @@
 {
-  "generated_at": 1797825256,
+  "generated_at": 1797860338,
   "items": [
+    {
+      "id": "0a2850132a9bd1bfa670e8bf5bdc7bbc87f8f43e",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Nestl\u00e9 data breach exposed information of 1 million accounts",
+      "link": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+      "summary": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestl\u00e9 stole the email addresses and other personal information of more than 1 million accounts. [...]",
+      "published": "2026-12-21 12:56:24",
+      "timestamp": 1797857784
+    },
+    {
+      "id": "f772be40bb8782acfbca3da230bec4d489992359",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+      "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+      "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install counts that the researchers say look artificial. A coding agent that installs one of the skills is",
+      "published": "2026-12-21 12:29:54",
+      "timestamp": 1797856194
+    },
+    {
+      "id": "225939c3f1e5e9516d7942d1704a5e277dabd246",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+      "link": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+      "summary": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI's test jobs use, which one script captured in an encrypted file that anyone could download. No stolen secret has been confirmed from",
+      "published": "2026-12-21 12:21:36",
+      "timestamp": 1797855696
+    },
+    {
+      "id": "cef82f64faef70f0b8c7bb22cce186d8b60a9468",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "European railway operator Eurostar discloses data breach",
+      "link": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+      "summary": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
+      "published": "2026-12-21 11:38:02",
+      "timestamp": 1797853082
+    },
+    {
+      "id": "c005f77e4735f8c9250b288226f63ddfc8338d7a",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+      "link": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+      "summary": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, according to ESET. The platform is said to have transitioned from a web-only version to offering an operating",
+      "published": "2026-12-21 11:30:25",
+      "timestamp": 1797852625
+    },
+    {
+      "id": "777738f293788af92cfd9bf362e783708845d05b",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Your Post-Quantum Migration Needs Five Deadlines",
+      "link": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+      "summary": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and ML-DSA. It does not break either standard, and NIST says it remains confident in both. Even so, the NSA on Dec. 2 and",
+      "published": "2026-12-21 11:30:00",
+      "timestamp": 1797852600
+    },
+    {
+      "id": "9b8ad2419acd2a0669bcb62474f719448af05a15",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+      "link": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+      "summary": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of blockchain and cryptocurrency companies with an aim to steal virtual assets. \"TraderTraitor actors operated a fictitious company, 'CITA",
+      "published": "2026-12-21 07:27:23",
+      "timestamp": 1797838043
+    },
     {
       "id": "2d6d520776d69716a12c5c550ec977bbbcbafa61",
       "source": "BleepingComputer",
@@ -332,16 +402,6 @@
       "timestamp": 1797541636
     },
     {
-      "id": "4b8d418f66d08e986004b44a945b5b9c8e8f81e5",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Booking.com warns of third-party breach exposing ID verification data",
-      "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-      "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
-      "published": "2026-12-17 20:19:23",
-      "timestamp": 1797538763
-    },
-    {
       "id": "6310f4d2b82bb734e86c8bd9574b80c18e651ef6",
       "source": "The Hacker News",
       "source_category": "General",
@@ -350,16 +410,6 @@
       "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart",
       "published": "2026-12-17 19:48:21",
       "timestamp": 1797536901
-    },
-    {
-      "id": "9308ee719d87bc4f981fc94ad3e68ef1d514f70b",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Redis suffers security breach exposing customer database backups",
-      "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-      "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
-      "published": "2026-12-17 19:24:00",
-      "timestamp": 1797535440
     },
     {
       "id": "2511f99744cbe392839ac1d0692c49e762604006",
@@ -692,26 +742,6 @@
       "timestamp": 1797344837
     },
     {
-      "id": "0716fa0f1aa8a966117b8d154f762b50c6ca5dca",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
-      "link": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
-      "summary": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN\u2019s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert. Did someone grant an attacker access to a corporate account? Did the loader launch another payload? ANY.RUN\u2019s 2026 Threat",
-      "published": "2026-12-15 12:40:00",
-      "timestamp": 1797338400
-    },
-    {
-      "id": "f464f78aef380dcf0a6b0de2d3eb671a32a0c026",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-      "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-      "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication controls and access restricted resources on the appliance. Successful exploitation of the flaw",
-      "published": "2026-12-15 12:35:00",
-      "timestamp": 1797338100
-    },
-    {
       "id": "2a6588aa840ed28886eb52c1c6a2246b226e8549",
       "source": "CISA Alerts",
       "source_category": "Blue Team",
@@ -720,36 +750,6 @@
       "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04",
       "published": "2026-12-15 12:00:00",
       "timestamp": 1797336000
-    },
-    {
-      "id": "5bca113a0e38eecd91531942550ebaef894d1857",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
-      "link": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
-      "summary": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your riskiest new developers sit in finance and marketing: AI assistants let anyone build an app in minutes, and agents copy-paste keys into code, logs, and transcripts, far from",
-      "published": "2026-12-15 11:00:00",
-      "timestamp": 1797332400
-    },
-    {
-      "id": "a927ca9b4464c95693bcb3737d8f1c63c31385ea",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
-      "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
-      "summary": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows unauthenticated remote code execution. \"Named NemesIIS Autohunt by its authors, the worm is designed to discover,",
-      "published": "2026-12-15 09:27:30",
-      "timestamp": 1797326850
-    },
-    {
-      "id": "826218ac71e332344b804ca1758dd68dc2450d9b",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
-      "link": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
-      "summary": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers. The add-ons, available on the official add-ons site, pose as diagnostic tools to trick users into installing them, according to Socket. Once installed, the extensions are capable of harvesting internet banking",
-      "published": "2026-12-15 08:46:42",
-      "timestamp": 1797324402
     },
     {
       "id": "4aacf69f862b53d92bc1f3b139ed42acd972fb25",
