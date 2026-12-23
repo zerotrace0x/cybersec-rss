@@ -1,6 +1,156 @@
 {
-  "generated_at": 1798017334,
+  "generated_at": 1798049874,
   "items": [
+    {
+      "id": "fe5c5bf870d09bfb65734e3a96b4c6333eeccd6b",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+      "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+      "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
+      "published": "2026-12-23 17:40:49",
+      "timestamp": 1798047649
+    },
+    {
+      "id": "91b062c3e5895e04ebbe37b30ee9de9e8994bcb6",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+      "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+      "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp accounts, sending fake invoices to customers and stealing further email, cloud and bank account",
+      "published": "2026-12-23 16:50:51",
+      "timestamp": 1798044651
+    },
+    {
+      "id": "933575448f5c1dba4749118c9e967c82a1c4fb6b",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+      "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+      "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users register themselves, a setting the company calls the default. Ops Manager is",
+      "published": "2026-12-23 16:09:00",
+      "timestamp": 1798042140
+    },
+    {
+      "id": "4b5ca60e4bf04b7ce860c34b24aff036c0e2ec94",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+      "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+      "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday. The flaw is reachable by any user with the Viewer role, which lets someone view dashboards but not edit them, and by visitors without accounts on",
+      "published": "2026-12-23 15:43:25",
+      "timestamp": 1798040605
+    },
+    {
+      "id": "dcc321549e84e06c524fc54e309ed56f99ca67a1",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+      "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+      "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers. The five affected sites are Vimm's Lair, MyRealGames, Ziperto,",
+      "published": "2026-12-23 15:29:06",
+      "timestamp": 1798039746
+    },
+    {
+      "id": "436734b0a9487e7af4be7fd2cc645a9949bc8a5a",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+      "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
+      "published": "2026-12-23 15:00:10",
+      "timestamp": 1798038010
+    },
+    {
+      "id": "556e4ec296329c706717805cd62a95e9f104cf94",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Game marketplace itch.io discloses data breach affecting early users",
+      "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+      "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
+      "published": "2026-12-23 13:54:39",
+      "timestamp": 1798034079
+    },
+    {
+      "id": "cff3f113b56c6af003a7153a2e55067b3ec076c2",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+      "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+      "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve forged answers for nonexistent names in the parent zone above it, without intercepted traffic or",
+      "published": "2026-12-23 12:56:04",
+      "timestamp": 1798030564
+    },
+    {
+      "id": "10b867fde449a480ef82c59d390d3528ae2d37a2",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+      "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+      "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network devices the attack requires. The fix is already in the stable kernels released",
+      "published": "2026-12-23 12:16:48",
+      "timestamp": 1798028208
+    },
+    {
+      "id": "29975eea81a7b4851ad517e37fde43c9245c38bf",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+      "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+      "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers. Which systems the credentials unlocked, when the access began, and who was behind it remain",
+      "published": "2026-12-23 12:09:21",
+      "timestamp": 1798027761
+    },
+    {
+      "id": "ad4d9814b642a2f6fe6dfcc05285b71f81a29626",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Why Helpdesk Verification Has to Work Both Ways",
+      "link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+      "summary": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they open Quick Assist and enter the code IT is about to send? Add the time pressure most social engineering relies on, and it's the kind of request that can catch even a careful",
+      "published": "2026-12-23 11:43:04",
+      "timestamp": 1798026184
+    },
+    {
+      "id": "cd86f2dcb30c3a54b8cdaaa0e46a3a9f65536f2d",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+      "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+      "summary": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the Gulf's largest English-language newspapers and digital news outlets. \"Add the ten media brands reached by November's Optimizely supply-chain attack,",
+      "published": "2026-12-23 11:41:17",
+      "timestamp": 1798026077
+    },
+    {
+      "id": "78448c0d1a299bba5b98320f85de57db6cfc693d",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Financial services giant Voya discloses data breach affecting advisors",
+      "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+      "summary": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
+      "published": "2026-12-23 10:40:05",
+      "timestamp": 1798022405
+    },
+    {
+      "id": "54ede2004a21374eb78ac92ac7f5722f19d0da05",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+      "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+      "summary": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had issued those credentials still accepted them. The attacker got into the cloud database service last week through a",
+      "published": "2026-12-23 10:00:46",
+      "timestamp": 1798020046
+    },
+    {
+      "id": "fb8532d53951da779e2894be2c452784311c111f",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+      "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+      "published": "2026-12-23 09:34:17",
+      "timestamp": 1798018457
+    },
     {
       "id": "575d3659042f443bad8b1812065616fffa7c9749",
       "source": "BleepingComputer",
@@ -272,36 +422,6 @@
       "timestamp": 1797894356
     },
     {
-      "id": "e1dca3c655daee4a8a131123a0d47a1abc22de58",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Yazio data breach exposes personal data of 26.5 million users",
-      "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
-      "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
-      "published": "2026-12-21 23:00:16",
-      "timestamp": 1797894016
-    },
-    {
-      "id": "8c57d446b669812097755a4cdb65738a6ff391d4",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
-      "link": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
-      "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
-      "published": "2026-12-21 21:02:55",
-      "timestamp": 1797886975
-    },
-    {
-      "id": "d6a4d90ea4168e08d6ac966547d8f65c75c8b598",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
-      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
-      "summary": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
-      "published": "2026-12-21 19:02:59",
-      "timestamp": 1797879779
-    },
-    {
       "id": "2027b10ab420044608b0256683f61dcb29613dd9",
       "source": "The Hacker News",
       "source_category": "General",
@@ -350,26 +470,6 @@
       "summary": "CyberStrikeAI allows threat actors to execute familiar intrusion techniques with agentic speed and scale. Microsoft examines observed activity and defenses that limit exposure. The post Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks appeared first on Microsoft Security Blog.",
       "published": "2026-12-21 16:48:41",
       "timestamp": 1797871721
-    },
-    {
-      "id": "1a1b4388ee40140b83e86db608155d14eddd3ad4",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "LastPass warns of new phishing attacks targeting master passwords",
-      "link": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
-      "summary": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
-      "published": "2026-12-21 16:01:21",
-      "timestamp": 1797868881
-    },
-    {
-      "id": "d99c34248411273b1afd9ab276f0391d9aae843d",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Coinbase discloses vendor data breach exposing KYC verification info",
-      "link": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
-      "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
-      "published": "2026-12-21 15:26:55",
-      "timestamp": 1797866815
     },
     {
       "id": "0a87e2e4600eb3ff685b6f956ccd4b1d78119e26",
@@ -662,56 +762,6 @@
       "timestamp": 1797519300
     },
     {
-      "id": "c47dc5fe7e02f2c7f1b4a00e52e4c40129a8f4b2",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-      "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-      "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction. At the heart of the attack lie AI agent skills,",
-      "published": "2026-12-17 14:49:19",
-      "timestamp": 1797518959
-    },
-    {
-      "id": "747f85d3b715a517936563e827150ddfe580d748",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-      "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
-      "summary": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also cannot crack a real key faster than existing attacks, which are themselves far out of reach. Ethereum's developers are",
-      "published": "2026-12-17 14:24:20",
-      "timestamp": 1797517460
-    },
-    {
-      "id": "61abb021973754d9bcb354716a45164923b34ea6",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
-      "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
-      "summary": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru, and say Tencent fixed the underlying flaws in October. Candiru is an Israeli company that sells",
-      "published": "2026-12-17 13:51:19",
-      "timestamp": 1797515479
-    },
-    {
-      "id": "286a5a97652c9ac5a1217a73c4cf9c168b034feb",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
-      "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
-      "summary": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery and Bootstrap,\" Reflectiz security researcher Or Sahar said. \"The loader opens a WebRTC data channel on UDP port 40000 and runs code it receives with eval.",
-      "published": "2026-12-17 12:57:41",
-      "timestamp": 1797512261
-    },
-    {
-      "id": "02d37602334bf191c775977643609b6cf5a7c2c9",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
-      "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
-      "summary": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven\u2019t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents numerous areas of opportunities. On December 9, CISA added six vulnerabilities to its Known Exploited Vulnerabilities Catalog based on evidence of",
-      "published": "2026-12-17 12:40:00",
-      "timestamp": 1797511200
-    },
-    {
       "id": "88d0948bbbc738fb104600fcac3ed04cf069dcc9",
       "source": "CISA Alerts",
       "source_category": "Blue Team",
@@ -720,56 +770,6 @@
       "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability CVE-2026-151754 Barracuda Email Security Gateway OS Command Injection Vulnerability CVE-2026-154269 Drupal Core Missing Authorization Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federa",
       "published": "2026-12-17 12:00:00",
       "timestamp": 1797508800
-    },
-    {
-      "id": "cac7fe76c72dc9917c43f57a94a2370d0bc42b03",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
-      "link": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
-      "summary": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlement is the largest amount ever obtained for a violation of the Children's Online Privacy Protection Rule. The agency said Google violated privacy laws for children by enabling",
-      "published": "2026-12-17 11:30:39",
-      "timestamp": 1797507039
-    },
-    {
-      "id": "be07571d512c3711144fb2887c4a231245aff49c",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-      "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-      "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. UPDATE: PHP patches 15 security flaws, including 5 critical RCEs \u2014 two of which have gone unfixed for over 20 years. \"These releases are part of PHP's",
-      "published": "2026-12-17 08:47:35",
-      "timestamp": 1797497255
-    },
-    {
-      "id": "1aa58ba3ff61a66ece254993045d04b4513b88bf",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-      "summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filter an organization's email. The company has released a patch and said it has \"identified exploitation activity affecting a limited number of ESG appliances.\" The flaw, tracked",
-      "published": "2026-12-17 08:36:28",
-      "timestamp": 1797496588
-    },
-    {
-      "id": "debbde5f649389fc623be09af02a6afb7bb411fe",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-      "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-      "summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institutions that work with them. The activity, observed by Proofpoint between November 2025 and September 2026, revolves",
-      "published": "2026-12-17 08:30:11",
-      "timestamp": 1797496211
-    },
-    {
-      "id": "8c22041bee7ad9f3f15649b7d82e1727529f3470",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-      "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-      "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to include employees' phone numbers and text communications. The department has taken the system offline and says it was already being retired. \"The incident that",
-      "published": "2026-12-17 08:01:26",
-      "timestamp": 1797494486
     },
     {
       "id": "7016b24600b4c4183afe27ad65be2ea9abacca03",
