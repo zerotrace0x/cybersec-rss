@@ -1,6 +1,56 @@
 {
-  "generated_at": 1797987007,
+  "generated_at": 1798017334,
   "items": [
+    {
+      "id": "575d3659042f443bad8b1812065616fffa7c9749",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+      "link": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+      "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
+      "published": "2026-12-23 08:30:49",
+      "timestamp": 1798014649
+    },
+    {
+      "id": "4aa6b9a3f1232d4352180bd654cf3cfe40e17af8",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+      "link": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+      "summary": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers. The risk it addresses is that chats recorded today could be decrypted years from now. Those chats are encrypted",
+      "published": "2026-12-23 08:21:46",
+      "timestamp": 1798014106
+    },
+    {
+      "id": "9eac9b14407d875a2195b69bcbe29a8ac972ebe4",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+      "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+      "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way back in. The company matched key IDs recorded in later successful sign-ins to client secrets that",
+      "published": "2026-12-23 08:06:55",
+      "timestamp": 1798013215
+    },
+    {
+      "id": "33ea138025d1f0bb066d0f62c2548e45be6b39b0",
+      "source": "Microsoft Security Blog",
+      "source_category": "Blue Team",
+      "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+      "summary": "Storm-3429 used valid Ivanti-linked app secrets to sign in to Microsoft Entra tenants and search mailboxes. Learn how to investigate, contain, and recover. The post Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access appeared first on Microsoft Security Blog.",
+      "published": "2026-12-23 03:35:12",
+      "timestamp": 1797996912
+    },
+    {
+      "id": "d46b3f7a225f8f0363674701d890f77ff103bd27",
+      "source": "Microsoft Security Blog",
+      "source_category": "Blue Team",
+      "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
+      "summary": "CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps. The post Defending against a critical JSON.parse vulnerability in Node.js appeared first on Microsoft Security Blog.",
+      "published": "2026-12-23 02:43:08",
+      "timestamp": 1797993788
+    },
     {
       "id": "f2242787f10c959c97f59ad27ae02b1594f81f41",
       "source": "BleepingComputer",
@@ -77,7 +127,7 @@
       "source_category": "General",
       "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
       "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-      "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release pipeline. The",
+      "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release",
       "published": "2026-12-22 14:53:38",
       "timestamp": 1797951218
     },
@@ -330,16 +380,6 @@
       "summary": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software download can come with malware. Even a simple friend request can put a phone at risk without the owner",
       "published": "2026-12-21 15:10:41",
       "timestamp": 1797865841
-    },
-    {
-      "id": "99fbcdac891e4cfc54a884b99a230bd871e18e7a",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
-      "link": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
-      "summary": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use. [...]",
-      "published": "2026-12-21 15:01:11",
-      "timestamp": 1797865271
     },
     {
       "id": "f772be40bb8782acfbca3da230bec4d489992359",
@@ -732,26 +772,6 @@
       "timestamp": 1797494486
     },
     {
-      "id": "a3013e97a5edf87d6638f8cb03fdf9b646a04eb9",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-      "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-      "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released yesterday for the three supported branches and, as an exception, for Drupal 10, which reached",
-      "published": "2026-12-17 07:14:15",
-      "timestamp": 1797491655
-    },
-    {
-      "id": "13fbd960147e67bbb6470cf71dbfe15df51b5c35",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-      "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to bypass authentication and execute any requests as an administrator. Patches for the vulnerability",
-      "published": "2026-12-17 05:16:22",
-      "timestamp": 1797484582
-    },
-    {
       "id": "7016b24600b4c4183afe27ad65be2ea9abacca03",
       "source": "CISA Alerts",
       "source_category": "Blue Team",
@@ -810,26 +830,6 @@
       "summary": "Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called agentic offensive frameworks (AOFs). These frameworks use AI agents to plan, adapt, and act with limited human intervention. The post Beyond patching: Protecting your business against AI-enabled attacks like ARTEX appeared first on Microsoft Security Blog.",
       "published": "2026-12-12 03:20:24",
       "timestamp": 1797045624
-    },
-    {
-      "id": "76967548707100ba0ca529f671ea131de9ab4181",
-      "source": "Microsoft Security Blog",
-      "source_category": "Blue Team",
-      "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
-      "summary": "Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender. The post Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance appeared first on Microsoft Security Blog.",
-      "published": "2026-12-11 21:40:18",
-      "timestamp": 1797025218
-    },
-    {
-      "id": "d260de58711e64f8d7fa8b085f541bf369e474fd",
-      "source": "Microsoft Security Blog",
-      "source_category": "Blue Team",
-      "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard\u2019s .NET arsenal",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
-      "summary": "To support their objective of gaining long-term access to target systems for intelligence collection, Russian state actor Secret Blizzard extensively uses sophisticated custom .NET-based espionage frameworks that incorporate modular architectures, layered communications, and custom obfuscation to maintain persistence and increase the complexity of analysis and detection. The post ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard\u2019s .NET arsenal appeared first on Microsoft Security B",
-      "published": "2026-12-11 17:00:00",
-      "timestamp": 1797008400
     },
     {
       "id": "24271b24e9cc565a95e95ffac278db3713a1d9b0",
