@@ -1,6 +1,96 @@
 {
-  "generated_at": 1798104806,
+  "generated_at": 1798135096,
   "items": [
+    {
+      "id": "59fcea9461567743cf5ce712b275e391a4ff76fe",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+      "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "summary": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. The software company said it has been made aware of \"complex AI-generated multi-step attacks\" that are being developed and used against NG/MF servers as part of \"targeted exploitation\" efforts, citing information",
+      "published": "2026-12-24 16:02:30",
+      "timestamp": 1798128150
+    },
+    {
+      "id": "31009ce932f4f86572e6487356b3d2e40afcc191",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+      "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+      "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News ahead of publication, said the payment pages are associated with portals for parking fines, utility",
+      "published": "2026-12-24 14:09:37",
+      "timestamp": 1798121377
+    },
+    {
+      "id": "a638ea1b0ea63fb4b8a2ee24c8469fcfaa4045df",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+      "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+      "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of which time zone they worked in just by keeping track of when they replied. That leaves the",
+      "published": "2026-12-24 14:06:20",
+      "timestamp": 1798121180
+    },
+    {
+      "id": "804aee1c3e10ecb8123503db32c37a27609f2620",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+      "published": "2026-12-24 14:00:43",
+      "timestamp": 1798120843
+    },
+    {
+      "id": "31adc16e7baa6aec6d333377ec6a7349a77f12ae",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+      "published": "2026-12-24 13:02:50",
+      "timestamp": 1798117370
+    },
+    {
+      "id": "7828ad19a4dc9f24b28386ab382d4db720d2ce52",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+      "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+      "published": "2026-12-24 10:50:25",
+      "timestamp": 1798109425
+    },
+    {
+      "id": "274f615246ce88d612b0379b3e9ecba4b4850e7b",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "MongoDB warns of critical flaw enabling admin password resets",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+      "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
+      "published": "2026-12-24 09:49:51",
+      "timestamp": 1798105791
+    },
+    {
+      "id": "87e228b7a826564011f7defd9dc01371de33490f",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+      "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+      "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle payloads, crafted model files, malformed SafeTensors objects, and probes for",
+      "published": "2026-12-24 09:24:19",
+      "timestamp": 1798104259
+    },
+    {
+      "id": "e0a3047068a72bb588554e3cdbf5da03d4e9509d",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vulnerability that could allow an attacker to gain access to protected information.",
+      "published": "2026-12-24 09:24:16",
+      "timestamp": 1798104256
+    },
     {
       "id": "ec85c69c8b4f7ae15485a75df53278ab6507f5b2",
       "source": "The Hacker News",
@@ -302,16 +392,6 @@
       "timestamp": 1797974712
     },
     {
-      "id": "2092929b793b3a21e4ee3d36d51d0b33eb176ceb",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "German police investigate teen behind AI-built Prime Market drug platform",
-      "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
-      "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
-      "published": "2026-12-22 18:50:58",
-      "timestamp": 1797965458
-    },
-    {
       "id": "806fcc0b3c6fb466b6db91124f4442b84152bf7f",
       "source": "The Hacker News",
       "source_category": "General",
@@ -332,26 +412,6 @@
       "timestamp": 1797960680
     },
     {
-      "id": "608fbe9dbc9ec273bf9b06687c96889910c983ce",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-      "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-      "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
-      "published": "2026-12-22 16:32:08",
-      "timestamp": 1797957128
-    },
-    {
-      "id": "8b2525f2037b5a15cad12aee83389dabb9434522",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-      "link": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-      "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
-      "published": "2026-12-22 15:36:47",
-      "timestamp": 1797953807
-    },
-    {
       "id": "cc476133182d8913abc594adaad1bcc5b43a007b",
       "source": "The Hacker News",
       "source_category": "General",
@@ -360,16 +420,6 @@
       "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release",
       "published": "2026-12-22 14:53:38",
       "timestamp": 1797951218
-    },
-    {
-      "id": "203ba243c19bd02d83ee99008578471af2005379",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Archetyp dark web marketplace admin gets nine years in prison",
-      "link": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
-      "summary": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
-      "published": "2026-12-22 12:17:34",
-      "timestamp": 1797941854
     },
     {
       "id": "02bcbd35e45d5e3704f55777f1dc1a98c1278ade",
@@ -720,56 +770,6 @@
       "summary": "The recent Linux kernel TCP race condition CVE-2026-98432 can be triggered through concurrent processing of incoming packets associated with a single TCP connection. The main publicly-discussed approach to trigger such concurrent processing is Multipath TCP. This post describes an alternate way to cause such concurrent processing through the interaction of Receive-Side Scaling and IP fragmentation. My goal here is not to explore how feasible it is to exploit this bug in practice, since that like",
       "published": "2026-12-18 08:00:00",
       "timestamp": 1797580800
-    },
-    {
-      "id": "1272a526cea6d8ee36fe5154324ed144f13902bb",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-      "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-      "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday. The company found no evidence that encrypted vaults or the keys that protect them were accessed or downloaded. The company disclosed the theft on",
-      "published": "2026-12-18 06:04:58",
-      "timestamp": 1797573898
-    },
-    {
-      "id": "ca6d312e92a86c81d39090803f80f2a0071b0c3e",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-      "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an affected Linux hosting server could use them to gain more access. A fixed build, 1.9.3.1039, is",
-      "published": "2026-12-18 06:00:54",
-      "timestamp": 1797573654
-    },
-    {
-      "id": "3594acd64b346a7ab85d3897d15ceca45b966b16",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-      "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-      "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code. \"",
-      "published": "2026-12-18 05:21:43",
-      "timestamp": 1797571303
-    },
-    {
-      "id": "04bb78913be44a555ec59f5e746f137d63bd5642",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-      "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-      "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass in the management API. \"The management console REST API of SonicWall SMA 1000 Series appliances",
-      "published": "2026-12-18 05:21:26",
-      "timestamp": 1797571286
-    },
-    {
-      "id": "e206e2d8ff6f75a9f551c745461574a8be63a2df",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-      "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-      "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. Four of the 13 vulnerabilities can lead to code execution on the system running the affected VMware software CVE-2026-149556 (CVSS score:",
-      "published": "2026-12-18 05:18:19",
-      "timestamp": 1797571099
     },
     {
       "id": "2197fd1f52b5a4301dbde3072c3fefcf23e81ef0",
