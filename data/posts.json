@@ -1,6 +1,26 @@
 {
-  "generated_at": 1798073885,
+  "generated_at": 1798104806,
   "items": [
+    {
+      "id": "ec85c69c8b4f7ae15485a75df53278ab6507f5b2",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server.",
+      "published": "2026-12-24 06:32:03",
+      "timestamp": 1798093923
+    },
+    {
+      "id": "4f3eed02e8fed4410ce398bff3d94c509c79ca2c",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-156441 (CVSS v3 score: 9.1) - A missing authentication for critical function",
+      "published": "2026-12-24 05:48:28",
+      "timestamp": 1798091308
+    },
     {
       "id": "732a173b45a5e72103d31f0dbbf7b5ab500c1ad6",
       "source": "Microsoft Security Blog",
@@ -760,26 +780,6 @@
       "summary": "Microsoft researchers used Project Hyenas to identify and validate a use-after-free vulnerability in the Linux kernel's SMB server. The post How Project Hyenas found a missing reference in ksmbd appeared first on Microsoft Security Blog.",
       "published": "2026-12-17 21:07:16",
       "timestamp": 1797541636
-    },
-    {
-      "id": "6310f4d2b82bb734e86c8bd9574b80c18e651ef6",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-      "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-      "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart",
-      "published": "2026-12-17 19:48:21",
-      "timestamp": 1797536901
-    },
-    {
-      "id": "2511f99744cbe392839ac1d0692c49e762604006",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-      "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-      "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What's interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off.",
-      "published": "2026-12-17 18:55:47",
-      "timestamp": 1797533747
     },
     {
       "id": "88d0948bbbc738fb104600fcac3ed04cf069dcc9",
