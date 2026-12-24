@@ -1,6 +1,56 @@
 {
-  "generated_at": 1798049874,
+  "generated_at": 1798073885,
   "items": [
+    {
+      "id": "732a173b45a5e72103d31f0dbbf7b5ab500c1ad6",
+      "source": "Microsoft Security Blog",
+      "source_category": "Blue Team",
+      "title": "Behind the prompts: What agentic attackers\u2019 own conversations reveal",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+      "summary": "AI-powered attacks are getting cheaper, but they're not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes. The post Behind the prompts: What agentic attackers\u2019 own conversations reveal appeared first on Microsoft Security Blog.",
+      "published": "2026-12-23 22:22:29",
+      "timestamp": 1798064549
+    },
+    {
+      "id": "7f60597a6e3bbe84e47a3679f334a007968d460f",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+      "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+      "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+      "published": "2026-12-23 20:56:29",
+      "timestamp": 1798059389
+    },
+    {
+      "id": "d2e033a13d1407b304922c078bf602a4ce1880a3",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Australian agencies pause online services over holidays to thwart hackers",
+      "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+      "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
+      "published": "2026-12-23 20:19:22",
+      "timestamp": 1798057162
+    },
+    {
+      "id": "234c64a5855cce0cfd7be217e1a39762861252eb",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+      "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+      "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the median time to fix was 6.6 days across all",
+      "published": "2026-12-23 19:36:16",
+      "timestamp": 1798054576
+    },
+    {
+      "id": "9962913578bb47db593842ad6f0dc3fddeac122a",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "W3C resets all account passwords after hackers breach its systems",
+      "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+      "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
+      "published": "2026-12-23 18:33:14",
+      "timestamp": 1798050794
+    },
     {
       "id": "fe5c5bf870d09bfb65734e3a96b4c6333eeccd6b",
       "source": "BleepingComputer",
@@ -100,6 +150,16 @@
       "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers. Which systems the credentials unlocked, when the access began, and who was behind it remain",
       "published": "2026-12-23 12:09:21",
       "timestamp": 1798027761
+    },
+    {
+      "id": "dc6b1d27697f19148d3ec224bdd09ff304f8b798",
+      "source": "CISA Alerts",
+      "source_category": "Blue Team",
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability CVE-2026-144980 Six Apart Movable Type Observable Discrepancy Vulnerability CVE-2026-156441 Quantum CatDV Server Missing Authentication for Critical Function Vulnerability CVE-2026-156442 Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability ",
+      "published": "2026-12-23 12:00:00",
+      "timestamp": 1798027200
     },
     {
       "id": "ad4d9814b642a2f6fe6dfcc05285b71f81a29626",
@@ -320,36 +380,6 @@
       "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview\u2014a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for authorized red-teaming, penetration testing, and automated binary and web vulnerability validation.",
       "published": "2026-12-22 12:00:00",
       "timestamp": 1797940800
-    },
-    {
-      "id": "a84f06545d0cdd7496b8bff4da9fe69249fa5247",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-      "link": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
-      "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
-      "published": "2026-12-22 11:11:31",
-      "timestamp": 1797937891
-    },
-    {
-      "id": "11673868fe04b781762539f4228d1955d414a98a",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-      "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
-      "published": "2026-12-22 10:05:05",
-      "timestamp": 1797933905
-    },
-    {
-      "id": "420f0c6f6070f159619a7f2c82924f5d032347e9",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
-      "link": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
-      "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
-      "published": "2026-12-22 09:01:11",
-      "timestamp": 1797930071
     },
     {
       "id": "4842ad8b1ead95ecf5593e7be406fd7e02bad148",
@@ -752,16 +782,6 @@
       "timestamp": 1797533747
     },
     {
-      "id": "a36252a55c1f476d3514df3db246109bbf0198d9",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
-      "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
-      "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today. Where a server's setup allows it, each of the two lets an attacker without an account crash a worker process, and command execution has been",
-      "published": "2026-12-17 14:55:00",
-      "timestamp": 1797519300
-    },
-    {
       "id": "88d0948bbbc738fb104600fcac3ed04cf069dcc9",
       "source": "CISA Alerts",
       "source_category": "Blue Team",
@@ -820,16 +840,6 @@
       "summary": "Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender. The post Agentic offensive framework used in software supply chain attack affecting hundreds appeared first on Microsoft Security Blog.",
       "published": "2026-12-14 18:45:07",
       "timestamp": 1797273907
-    },
-    {
-      "id": "111cc3cfbcb3b30f2000a7a3f8bf2fa86e3623ee",
-      "source": "Microsoft Security Blog",
-      "source_category": "Blue Team",
-      "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
-      "summary": "Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called agentic offensive frameworks (AOFs). These frameworks use AI agents to plan, adapt, and act with limited human intervention. The post Beyond patching: Protecting your business against AI-enabled attacks like ARTEX appeared first on Microsoft Security Blog.",
-      "published": "2026-12-12 03:20:24",
-      "timestamp": 1797045624
     },
     {
       "id": "24271b24e9cc565a95e95ffac278db3713a1d9b0",
@@ -1180,16 +1190,6 @@
       "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-111357 Ivanti Connect Secure Missing Authentication for Critical Function Vulnerability CVE-2026-118527 Ivanti Connect Secure Generation of Predictable Numbers or Identifiers Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Direct",
       "published": "2026-10-30 12:00:00",
       "timestamp": 1793361600
-    },
-    {
-      "id": "ccc703c7f9a2370a21f6783be3d1a7d0e17cc6a8",
-      "source": "CISA Alerts",
-      "source_category": "Blue Team",
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "link": "https://www.cisa.gov/news-events/alerts/2026/10/29/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-97229 GitLab Community Edition and Enterprise Edition Integer Overflow or Wraparound vulnerability CVE-2026-76418 Cisco Secure Firewall ASA Software and Cisco Secure FTD Software Unchecked Return Value to NULL Pointer Dereference Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risk",
-      "published": "2026-10-29 12:00:00",
-      "timestamp": 1793275200
     },
     {
       "id": "12335005738b204a8f8305190f73490570333b75",
