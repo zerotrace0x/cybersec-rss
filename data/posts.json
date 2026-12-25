@@ -1,6 +1,56 @@
 {
-  "generated_at": 1798169670,
+  "generated_at": 1798202598,
   "items": [
+    {
+      "id": "9d24e96728197a082abd7e8b5cee550a64137edc",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA",
+      "published": "2026-12-25 10:01:01",
+      "timestamp": 1798192861
+    },
+    {
+      "id": "cbe9f9d99a55bba7a0a3ff850af5ebe81ce51f72",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+      "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+      "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices",
+      "published": "2026-12-25 09:15:38",
+      "timestamp": 1798190138
+    },
+    {
+      "id": "1521fd5e36b3bcc450beb463aef697a8d3d1ab94",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+      "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception. Research by the",
+      "published": "2026-12-25 06:53:34",
+      "timestamp": 1798181614
+    },
+    {
+      "id": "d2cd939633ea3ec5af3fdd71a401a1a584cf5268",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+      "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+      "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI",
+      "published": "2026-12-25 06:09:38",
+      "timestamp": 1798178978
+    },
+    {
+      "id": "51e0feba182ebc2bcbff92c7517a4f8774bd7e9a",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+      "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+      "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job",
+      "published": "2026-12-25 05:46:28",
+      "timestamp": 1798177588
+    },
     {
       "id": "347b087df7076a538a3722833181585ce1da2b30",
       "source": "BleepingComputer",
@@ -702,16 +752,6 @@
       "timestamp": 1797613200
     },
     {
-      "id": "fe53b7ffd2ab2ba2ccd97f3349afe6576ef09c71",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-      "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-      "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an open-source AI gateway that sits between a company's applications and its AI model providers, holding the keys for those",
-      "published": "2026-12-18 12:02:23",
-      "timestamp": 1797595343
-    },
-    {
       "id": "43cecc58f68e702d28025bb0bc65a9a656d1cf40",
       "source": "CISA Alerts",
       "source_category": "Blue Team",
@@ -720,46 +760,6 @@
       "summary": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-146868 Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability CVE-2026-146879 Mitel MiCollab Use of Hard-coded Credentials Vulnerability CVE-2026-146888 Mitel MiCollab OS Command Injection Vulnerabi",
       "published": "2026-12-18 12:00:00",
       "timestamp": 1797595200
-    },
-    {
-      "id": "9fe8dc18f5bb42d063394cd29a512bb132130395",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-      "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
-      "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First signs of the activity were recorded in July 2026. \"The July and December infrastructure point to the",
-      "published": "2026-12-18 11:37:38",
-      "timestamp": 1797593858
-    },
-    {
-      "id": "bd508b6f87642a41713faa44292765e85d2351dc",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
-      "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
-      "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same standard yet. Most went into production configured, switched on, and reported as done, without facing a real prompt injection or jailbreak. And",
-      "published": "2026-12-18 11:25:19",
-      "timestamp": 1797593119
-    },
-    {
-      "id": "9e689bdddfcc52aa568c5339cc052cc313024ef5",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-      "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-      "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip IP-based access rules in some 10.2.x configurations. The fixes are in versions 9.2.17 and 10.2.2, released on",
-      "published": "2026-12-18 11:13:35",
-      "timestamp": 1797592415
-    },
-    {
-      "id": "7e18580832dd7f59eb6308c4d4937f66427e6a64",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-      "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The first vulnerability is CVE-2026-133146 (CVSS score: 9.5), an incomplete list of disallowed inputs vulnerability in",
-      "published": "2026-12-18 08:56:08",
-      "timestamp": 1797584168
     },
     {
       "id": "27a8eb7ceadefbc24911bce8a0ffb60f3a74cdca",
