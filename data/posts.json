@@ -1,6 +1,16 @@
 {
-  "generated_at": 1798407435,
+  "generated_at": 1798428830,
   "items": [
+    {
+      "id": "260b70bf110d0da59713bf8652460e90945929e1",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+      "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+      "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw. The flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the",
+      "published": "2026-12-28 03:04:29",
+      "timestamp": 1798427069
+    },
     {
       "id": "84c45b34975bed41cebb8c7bd8c60a1026f3187f",
       "source": "BleepingComputer",
@@ -720,16 +730,6 @@
       "summary": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, according to ESET. The platform is said to have transitioned from a web-only version to offering an operating",
       "published": "2026-12-21 11:30:25",
       "timestamp": 1797852625
-    },
-    {
-      "id": "777738f293788af92cfd9bf362e783708845d05b",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Your Post-Quantum Migration Needs Five Deadlines",
-      "link": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
-      "summary": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and ML-DSA. It does not break either standard, and NIST says it remains confident in both. Even so, the NSA on Dec. 2 and",
-      "published": "2026-12-21 11:30:00",
-      "timestamp": 1797852600
     },
     {
       "id": "7b5f50af6d529166a8e012c6f16cc8da6b677d8f",
