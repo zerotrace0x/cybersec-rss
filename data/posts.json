@@ -1,6 +1,76 @@
 {
-  "generated_at": 1798428830,
+  "generated_at": 1798469761,
   "items": [
+    {
+      "id": "3e9270f2df4bb7107062b5094e6e8d34301189f8",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Microsoft to disable Exchange Online basic auth by default in January",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+      "summary": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
+      "published": "2026-12-28 14:39:18",
+      "timestamp": 1798468758
+    },
+    {
+      "id": "df02025e9d53acc445e2f023a17b4f5538a09b5d",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Microsoft Teams now lets admins block custom file extensions",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+      "summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
+      "published": "2026-12-28 13:28:56",
+      "timestamp": 1798464536
+    },
+    {
+      "id": "edbccc6f239ea1050a2fac85af829f59b13e3be7",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Academic publishing giant Springer Nature hit by cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+      "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
+      "published": "2026-12-28 12:23:41",
+      "timestamp": 1798460621
+    },
+    {
+      "id": "b8dea121322fc7e2ce3823a453efa79f262b7950",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+      "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+      "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory, published yesterday on the Cacti project's GitHub page, lists versions 1.2.0 through 1.2.31 as affected, scores the flaw",
+      "published": "2026-12-28 05:46:55",
+      "timestamp": 1798436815
+    },
+    {
+      "id": "072aa4637f7387cd6fa9e868b4658561b2bd3cbc",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer's source code from GitHub repositories, files uploaded to Vibe,",
+      "published": "2026-12-28 04:34:56",
+      "timestamp": 1798432496
+    },
+    {
+      "id": "1100dee6a418bbe26a39934728e8d5047e98c8db",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+      "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+      "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages. The vulnerability, tracked as",
+      "published": "2026-12-28 04:16:20",
+      "timestamp": 1798431380
+    },
+    {
+      "id": "1469caca68c349f043b7c0b285f00aba1f5bd5c2",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+      "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+      "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that managed service providers (MSPs) and IT teams use to manage support tickets, billing, and client work, and its servers can",
+      "published": "2026-12-28 03:49:24",
+      "timestamp": 1798429764
+    },
     {
       "id": "260b70bf110d0da59713bf8652460e90945929e1",
       "source": "The Hacker News",
@@ -322,16 +392,6 @@
       "timestamp": 1798059389
     },
     {
-      "id": "d2e033a13d1407b304922c078bf602a4ce1880a3",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Australian agencies pause online services over holidays to thwart hackers",
-      "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-      "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
-      "published": "2026-12-23 20:19:22",
-      "timestamp": 1798057162
-    },
-    {
       "id": "234c64a5855cce0cfd7be217e1a39762861252eb",
       "source": "The Hacker News",
       "source_category": "General",
@@ -340,26 +400,6 @@
       "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the median time to fix was 6.6 days across all",
       "published": "2026-12-23 19:36:16",
       "timestamp": 1798054576
-    },
-    {
-      "id": "9962913578bb47db593842ad6f0dc3fddeac122a",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "W3C resets all account passwords after hackers breach its systems",
-      "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-      "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
-      "published": "2026-12-23 18:33:14",
-      "timestamp": 1798050794
-    },
-    {
-      "id": "fe5c5bf870d09bfb65734e3a96b4c6333eeccd6b",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-      "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-      "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
-      "published": "2026-12-23 17:40:49",
-      "timestamp": 1798047649
     },
     {
       "id": "91b062c3e5895e04ebbe37b30ee9de9e8994bcb6",
@@ -690,46 +730,6 @@
       "summary": "CyberStrikeAI allows threat actors to execute familiar intrusion techniques with agentic speed and scale. Microsoft examines observed activity and defenses that limit exposure. The post Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks appeared first on Microsoft Security Blog.",
       "published": "2026-12-21 16:48:41",
       "timestamp": 1797871721
-    },
-    {
-      "id": "0a87e2e4600eb3ff685b6f956ccd4b1d78119e26",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-      "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-      "summary": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software download can come with malware. Even a simple friend request can put a phone at risk without the owner",
-      "published": "2026-12-21 15:10:41",
-      "timestamp": 1797865841
-    },
-    {
-      "id": "f772be40bb8782acfbca3da230bec4d489992359",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
-      "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-      "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install counts that the researchers say look artificial. A coding agent that installs one of the skills is",
-      "published": "2026-12-21 12:29:54",
-      "timestamp": 1797856194
-    },
-    {
-      "id": "225939c3f1e5e9516d7942d1704a5e277dabd246",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
-      "link": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
-      "summary": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI's test jobs use, which one script captured in an encrypted file that anyone could download. No stolen secret has been confirmed from",
-      "published": "2026-12-21 12:21:36",
-      "timestamp": 1797855696
-    },
-    {
-      "id": "c005f77e4735f8c9250b288226f63ddfc8338d7a",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
-      "link": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
-      "summary": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, according to ESET. The platform is said to have transitioned from a web-only version to offering an operating",
-      "published": "2026-12-21 11:30:25",
-      "timestamp": 1797852625
     },
     {
       "id": "7b5f50af6d529166a8e012c6f16cc8da6b677d8f",
