@@ -1,6 +1,76 @@
 {
-  "generated_at": 1798502362,
+  "generated_at": 1798523756,
   "items": [
+    {
+      "id": "d560e9ef919dc19c332cbe293a0e88d7303b2c1e",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+      "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+      "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company said in an update. \"Hosted instances are all patched and show no evidence of",
+      "published": "2026-12-29 04:18:04",
+      "timestamp": 1798517884
+    },
+    {
+      "id": "6460ef2d017d34b4c74d5580aa51a6325a0d4c3e",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+      "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+      "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public evidence that anyone has used the key to push a fake update. The developers left the key in place on",
+      "published": "2026-12-29 04:07:44",
+      "timestamp": 1798517264
+    },
+    {
+      "id": "abcec7a7a046c62fa388694b29c98d70f6d7955c",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+      "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+      "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential configured through the service, even at organizations the company has not contacted. The service stores secrets that",
+      "published": "2026-12-29 03:48:40",
+      "timestamp": 1798516120
+    },
+    {
+      "id": "8e45331dc83dfb89d52082c45d3b2d4d1e74f905",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+      "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+      "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and 25.0.15, went out today and address seven vulnerabilities, two of them rated critical. The company is aware of a small number of targeted attacks and has not",
+      "published": "2026-12-29 03:36:54",
+      "timestamp": 1798515414
+    },
+    {
+      "id": "ec60f13a9eea955722521cc29ddf25bea3db94e6",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+      "link": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+      "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defenders have AI too, mostly as agents that take one task at a time: summarize an advisory, write a detection, hunt a hash",
+      "published": "2026-12-29 03:18:00",
+      "timestamp": 1798514280
+    },
+    {
+      "id": "4a13ddab384fd009a5a788e8da3ffd9845135187",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users\u2019 GitHub OAuth Tokens",
+      "link": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+      "summary": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday. The last of the uploads queries Galaxy's database for users' GitHub OAuth tokens, the access keys created when someone signs in to Galaxy with a GitHub account.",
+      "published": "2026-12-29 03:17:05",
+      "timestamp": 1798514225
+    },
+    {
+      "id": "c108f5820e6c03978226399fe698e8bfdd41700e",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+      "link": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+      "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets anyone read files inside the SOGo container without signing in, and it says the information in those files can give access to every mailbox on the server. The only release with",
+      "published": "2026-12-29 03:01:25",
+      "timestamp": 1798513285
+    },
     {
       "id": "d5b30083e7727a59c56f9b6b736be774aa6ee4c2",
       "source": "BleepingComputer",
@@ -632,26 +702,6 @@
       "timestamp": 1797960680
     },
     {
-      "id": "cc476133182d8913abc594adaad1bcc5b43a007b",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-      "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-      "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release",
-      "published": "2026-12-22 14:53:38",
-      "timestamp": 1797951218
-    },
-    {
-      "id": "02bcbd35e45d5e3704f55777f1dc1a98c1278ade",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-      "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-      "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major improvements over their predecessors, Claude Opus 5.5 and Sonnet 5.5. \"Like previous models, Opus 5.6 and Sonnet 5.6",
-      "published": "2026-12-22 12:01:04",
-      "timestamp": 1797940864
-    },
-    {
       "id": "90470d107673e54dda2b150c9b2158a69269f6d3",
       "source": "CISA Alerts",
       "source_category": "Blue Team",
@@ -660,56 +710,6 @@
       "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk e",
       "published": "2026-12-22 12:00:00",
       "timestamp": 1797940800
-    },
-    {
-      "id": "8dc9d63eecbd0fbc2251a179b5c7abaacfbc5b6a",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
-      "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-      "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview\u2014a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for authorized red-teaming, penetration testing, and automated binary and web vulnerability validation.",
-      "published": "2026-12-22 12:00:00",
-      "timestamp": 1797940800
-    },
-    {
-      "id": "4842ad8b1ead95ecf5593e7be406fd7e02bad148",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-      "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
-      "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for managing OpenWrt routers. The default firewall blocks access to the web server from the internet, so with standard",
-      "published": "2026-12-22 08:51:20",
-      "timestamp": 1797929480
-    },
-    {
-      "id": "bba97aed6813df13e0c2eb92e060a098733331c9",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
-      "link": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
-      "summary": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec, France, and Rafael Lenoir (aka Hollow, Clown Piece, and Trihash), 27, of Valdalliere, France, with two",
-      "published": "2026-12-22 07:33:08",
-      "timestamp": 1797924788
-    },
-    {
-      "id": "2c416afe9d0616d6dae300bb629d0c75150272af",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-      "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-      "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database. The iPhone maker said the issue was addressed by restricting",
-      "published": "2026-12-22 02:39:40",
-      "timestamp": 1797907180
-    },
-    {
-      "id": "562b96a4923d1243907c00d063399d5f18faa574",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-      "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-      "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429. \"The activity involved unauthorized access and use of application credentials used to access",
-      "published": "2026-12-22 02:28:11",
-      "timestamp": 1797906491
     },
     {
       "id": "7abb6854589cf249bb2116ffe10afda117d376d2",
