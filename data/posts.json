@@ -1,6 +1,96 @@
 {
-  "generated_at": 1798523756,
+  "generated_at": 1798553293,
   "items": [
+    {
+      "id": "7ee69a9d8c7242dd0db0332d1a8938452228e0a8",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+      "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+      "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix, separate from an earlier IPv6 firewall bypass patched this month. The demonstration stopped at SSH's",
+      "published": "2026-12-29 12:46:39",
+      "timestamp": 1798548399
+    },
+    {
+      "id": "dfe2d043c73aa449b048c1494983137296003215",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+      "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+      "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p. It has been described as a shortcoming arising from the use of unvalidated external",
+      "published": "2026-12-29 12:31:15",
+      "timestamp": 1798547475
+    },
+    {
+      "id": "f607135e4fe85b38a3c49e6f701b6854408d59d1",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Red Hat takes Ansible Galaxy offline following security breach",
+      "link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+      "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
+      "published": "2026-12-29 12:28:42",
+      "timestamp": 1798547322
+    },
+    {
+      "id": "2ac2533228616e0d15a4db1647940cff481e42f9",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "A Defensive Framework to Mitigate Agentic Attacks",
+      "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+      "summary": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next job. To understand the agentic attacks, imagine an orchestra of Agents each with their expertise and",
+      "published": "2026-12-29 12:15:11",
+      "timestamp": 1798546511
+    },
+    {
+      "id": "1b237413035aba7f2d75451e0ac341d7e28011c2",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+      "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below -",
+      "published": "2026-12-29 12:03:05",
+      "timestamp": 1798545785
+    },
+    {
+      "id": "e0bc0ccf8e26de4fc80e55042ee35999ce4d711c",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Microsoft Defender fails to block malicious sites on iPhones",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+      "summary": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
+      "published": "2026-12-29 10:56:50",
+      "timestamp": 1798541810
+    },
+    {
+      "id": "c2f84ca7158b6ec5451fab9e433af316fa06ac2d",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
+      "published": "2026-12-29 09:16:32",
+      "timestamp": 1798535792
+    },
+    {
+      "id": "d3d34010f62c3422c5743d55b40f411899ee1e4f",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Citrix discloses breach, urges customers to rotate credentials",
+      "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+      "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
+      "published": "2026-12-29 08:14:58",
+      "timestamp": 1798532098
+    },
+    {
+      "id": "5d56106233d9c906ab04143bce4725665a296ba9",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+      "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server. According to Pluto Security,",
+      "published": "2026-12-29 07:50:25",
+      "timestamp": 1798530625
+    },
     {
       "id": "d560e9ef919dc19c332cbe293a0e88d7303b2c1e",
       "source": "The Hacker News",
@@ -105,7 +195,7 @@
       "id": "95407833516fe606ef6012e8a74853579e20dc8a",
       "source": "The Hacker News",
       "source_category": "General",
-      "title": "\u26a1 Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+      "title": "\u26a1 Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
       "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
       "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds? It works the other way around, too.",
       "published": "2026-12-28 17:00:39",
@@ -117,7 +207,7 @@
       "source_category": "General",
       "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
       "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
-      "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed by Broadcom's cybersecurity division, took place between October 10 and 16, 2026. It involved a single IP address (\"",
+      "summary": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the gateways. The activity, according to Lupovis, involved two different operators and two different entry points, but targeted the same database table at the end of both routes. \"One reached a company's",
       "published": "2026-12-28 16:27:40",
       "timestamp": 1798475260
     },
@@ -292,26 +382,6 @@
       "timestamp": 1798303778
     },
     {
-      "id": "b9e0bfa46c10ba8620c0ccef3032eda8a763b761",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-      "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-      "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
-      "published": "2026-12-26 15:32:34",
-      "timestamp": 1798299154
-    },
-    {
-      "id": "79002e4458a43aed532a1a1c1faf3ee7fca49678",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-      "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
-      "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
-      "published": "2026-12-26 14:31:40",
-      "timestamp": 1798295500
-    },
-    {
       "id": "1ae38a3c282ee1761e0fcbccbcf52a14607088f5",
       "source": "The Hacker News",
       "source_category": "General",
@@ -372,16 +442,6 @@
       "timestamp": 1798214027
     },
     {
-      "id": "0fe3f469276efd90d3f712765f305d6a89aa7468",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-      "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-      "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
-      "published": "2026-12-25 15:21:32",
-      "timestamp": 1798212092
-    },
-    {
       "id": "9d24e96728197a082abd7e8b5cee550a64137edc",
       "source": "The Hacker News",
       "source_category": "General",
@@ -430,16 +490,6 @@
       "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job",
       "published": "2026-12-25 05:46:28",
       "timestamp": 1798177588
-    },
-    {
-      "id": "347b087df7076a538a3722833181585ce1da2b30",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Singapore healthcare data breach impacts 1.1 million people",
-      "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-      "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
-      "published": "2026-12-24 20:35:45",
-      "timestamp": 1798144545
     },
     {
       "id": "59fcea9461567743cf5ce712b275e391a4ff76fe",
@@ -632,36 +682,6 @@
       "timestamp": 1798026077
     },
     {
-      "id": "54ede2004a21374eb78ac92ac7f5722f19d0da05",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
-      "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
-      "summary": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had issued those credentials still accepted them. The attacker got into the cloud database service last week through a",
-      "published": "2026-12-23 10:00:46",
-      "timestamp": 1798020046
-    },
-    {
-      "id": "4aa6b9a3f1232d4352180bd654cf3cfe40e17af8",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
-      "link": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
-      "summary": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers. The risk it addresses is that chats recorded today could be decrypted years from now. Those chats are encrypted",
-      "published": "2026-12-23 08:21:46",
-      "timestamp": 1798014106
-    },
-    {
-      "id": "9eac9b14407d875a2195b69bcbe29a8ac972ebe4",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
-      "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-      "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way back in. The company matched key IDs recorded in later successful sign-ins to client secrets that",
-      "published": "2026-12-23 08:06:55",
-      "timestamp": 1798013215
-    },
-    {
       "id": "33ea138025d1f0bb066d0f62c2548e45be6b39b0",
       "source": "Microsoft Security Blog",
       "source_category": "Blue Team",
@@ -680,26 +700,6 @@
       "summary": "CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps. The post Defending against a critical JSON.parse vulnerability in Node.js appeared first on Microsoft Security Blog.",
       "published": "2026-12-23 02:43:08",
       "timestamp": 1797993788
-    },
-    {
-      "id": "806fcc0b3c6fb466b6db91124f4442b84152bf7f",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-      "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-      "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in late last week and moved through internal systems for 32 hours before being cut off. The attacker also read or",
-      "published": "2026-12-22 17:42:41",
-      "timestamp": 1797961361
-    },
-    {
-      "id": "a5672edf991ff0777b889a12c95dd7536eecd084",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-      "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-      "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure",
-      "published": "2026-12-22 17:31:20",
-      "timestamp": 1797960680
     },
     {
       "id": "90470d107673e54dda2b150c9b2158a69269f6d3",
