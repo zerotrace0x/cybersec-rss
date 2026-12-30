@@ -1,6 +1,56 @@
 {
-  "generated_at": 1798636538,
+  "generated_at": 1798664210,
   "items": [
+    {
+      "id": "f8afe43da2636db3b84891917c8dce2aa8c6f91c",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Princess Cruises phishing emails use real customer booking data",
+      "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+      "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
+      "published": "2026-12-30 16:31:42",
+      "timestamp": 1798648302
+    },
+    {
+      "id": "8f8ba858e9dad46c06fe1b314639ca4e365a0e65",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+      "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
+      "published": "2026-12-30 15:26:18",
+      "timestamp": 1798644378
+    },
+    {
+      "id": "2f11c722b74de972e241c7a31be7f9f9d4e3bf7e",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+      "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints located in 69 countries for CVE-2026-19490 (CVSS score: 9.3), an authentication bypass vulnerability that was patched by",
+      "published": "2026-12-30 15:18:58",
+      "timestamp": 1798643938
+    },
+    {
+      "id": "000abfdf87b40590c79a8c18794ed87060044ab9",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+      "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+      "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-severity flaws is below - CVE-2026-162355 (CVSS score: 9.6) - An external control of file name or path vulnerability that could be exploited by an attacker with access to the",
+      "published": "2026-12-30 15:07:26",
+      "timestamp": 1798643246
+    },
+    {
+      "id": "e8e5c723a241649d2b49af0ef09540570bd5c80a",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Apache Software Foundation discloses breach, resets credentials",
+      "link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+      "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+      "published": "2026-12-30 13:58:29",
+      "timestamp": 1798639109
+    },
     {
       "id": "6e765f16f90707ffdc60dfabbc350565df28de4d",
       "source": "BleepingComputer",
@@ -20,6 +70,16 @@
       "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
       "published": "2026-12-30 12:51:52",
       "timestamp": 1798635112
+    },
+    {
+      "id": "92eebe8602a799176535024b73076d5a527879e8",
+      "source": "CISA Alerts",
+      "source_category": "Blue Team",
+      "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+      "summary": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-2026-94182 PaperCut NG/MF Weak Authentication Vulnerability CVE-2026-107101 Trellix HX Console Authentication Bypass by Spoofing Vulnerability CVE-2026-107105 Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-149566 Broadcom VMware vC",
+      "published": "2026-12-30 12:00:00",
+      "timestamp": 1798632000
     },
     {
       "id": "6bde63a7c189937eef420f7da4f4173f9b47fc38",
@@ -252,16 +312,6 @@
       "timestamp": 1798535792
     },
     {
-      "id": "d3d34010f62c3422c5743d55b40f411899ee1e4f",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Citrix discloses breach, urges customers to rotate credentials",
-      "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-      "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
-      "published": "2026-12-29 08:14:58",
-      "timestamp": 1798532098
-    },
-    {
       "id": "5d56106233d9c906ab04143bce4725665a296ba9",
       "source": "The Hacker News",
       "source_category": "General",
@@ -340,26 +390,6 @@
       "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets anyone read files inside the SOGo container without signing in, and it says the information in those files can give access to every mailbox on the server. The only release with",
       "published": "2026-12-29 03:01:25",
       "timestamp": 1798513285
-    },
-    {
-      "id": "d5b30083e7727a59c56f9b6b736be774aa6ee4c2",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Japan suspends some online services after My Number Portal breach",
-      "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
-      "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
-      "published": "2026-12-28 22:51:08",
-      "timestamp": 1798498268
-    },
-    {
-      "id": "a35700a3c9e26526378b96547c00bbe8407d30ac",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Blackboard confirms security breach behind global LMS outage",
-      "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
-      "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
-      "published": "2026-12-28 21:37:41",
-      "timestamp": 1798493861
     },
     {
       "id": "95407833516fe606ef6012e8a74853579e20dc8a",
@@ -670,26 +700,6 @@
       "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the median time to fix was 6.6 days across all",
       "published": "2026-12-23 19:36:16",
       "timestamp": 1798054576
-    },
-    {
-      "id": "91b062c3e5895e04ebbe37b30ee9de9e8994bcb6",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-      "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-      "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp accounts, sending fake invoices to customers and stealing further email, cloud and bank account",
-      "published": "2026-12-23 16:50:51",
-      "timestamp": 1798044651
-    },
-    {
-      "id": "933575448f5c1dba4749118c9e967c82a1c4fb6b",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-      "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-      "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users register themselves, a setting the company calls the default. Ops Manager is",
-      "published": "2026-12-23 16:09:00",
-      "timestamp": 1798042140
     },
     {
       "id": "dc6b1d27697f19148d3ec224bdd09ff304f8b798",
@@ -1180,16 +1190,6 @@
       "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-19868 SonicWall SonicOS SSLVPN Use of Single-factor Authentication Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for",
       "published": "2026-11-06 12:00:00",
       "timestamp": 1793966400
-    },
-    {
-      "id": "8fe343a9bdac7dd84ce01ffc22db9eeb049f3aab",
-      "source": "CISA Alerts",
-      "source_category": "Blue Team",
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "link": "https://www.cisa.gov/news-events/alerts/2026/11/04/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2024-27834 Apple Multiple Products Improper Authentication Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civi",
-      "published": "2026-11-04 12:00:00",
-      "timestamp": 1793793600
     },
     {
       "id": "12335005738b204a8f8305190f73490570333b75",
