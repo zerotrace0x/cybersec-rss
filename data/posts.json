@@ -1,6 +1,66 @@
 {
-  "generated_at": 1798680382,
+  "generated_at": 1798710897,
   "items": [
+    {
+      "id": "9fbe086e4a218e4a318b3ae41cefd267bdc4cd4e",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google\u2019s Gemini 4 Code Theft",
+      "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter. There is no evidence that the incident had any material impact, with no source code, customer or",
+      "published": "2026-12-31 08:51:31",
+      "timestamp": 1798707091
+    },
+    {
+      "id": "10d6bc6fb1534b07d9f5008e2221501cdb432c42",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The Trellix HX Console flaws added to the KEV catalog are listed below - CVE-2026-107101 (CVSS score: 9.2) - An",
+      "published": "2026-12-31 08:48:35",
+      "timestamp": 1798706915
+    },
+    {
+      "id": "e65536d11da20ff6f39c2ca19c291256428b4c24",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+      "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+      "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs classical X25519 with NIST's ML-KEM-768, as the preferred TLS 1.3 key exchange mechanism on supported Android 12 and higher",
+      "published": "2026-12-31 08:34:19",
+      "timestamp": 1798706059
+    },
+    {
+      "id": "f9d765d3927e73c28b1a6c86c829b92749267a6f",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "Vim flaw lets a crafted text file run commands when opened",
+      "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+      "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
+      "published": "2026-12-31 08:15:23",
+      "timestamp": 1798704923
+    },
+    {
+      "id": "e637df17cecf6441bf17e13d62171ff99a557c22",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+      "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+      "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight years earlier than the plan the agency set on October 27. Deprecation means the agency now advises moving off the two",
+      "published": "2026-12-31 02:17:50",
+      "timestamp": 1798683470
+    },
+    {
+      "id": "20a7ee429ee728833b52a64c279be841e184f87b",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+      "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+      "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No login credentials, including passwords and tokens, no payment card or bank account numbers, and none of the business data customers store in its applications",
+      "published": "2026-12-31 01:18:44",
+      "timestamp": 1798679924
+    },
     {
       "id": "8d8d501a2139cf4ce31da77195ec273d7bc85230",
       "source": "The Hacker News",
@@ -322,16 +382,6 @@
       "timestamp": 1798545600
     },
     {
-      "id": "e0bc0ccf8e26de4fc80e55042ee35999ce4d711c",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Microsoft Defender fails to block malicious sites on iPhones",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
-      "summary": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
-      "published": "2026-12-29 10:56:50",
-      "timestamp": 1798541810
-    },
-    {
       "id": "5d56106233d9c906ab04143bce4725665a296ba9",
       "source": "The Hacker News",
       "source_category": "General",
@@ -650,56 +700,6 @@
       "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News ahead of publication, said the payment pages are associated with portals for parking fines, utility",
       "published": "2026-12-24 14:09:37",
       "timestamp": 1798121377
-    },
-    {
-      "id": "a638ea1b0ea63fb4b8a2ee24c8469fcfaa4045df",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-      "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-      "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of which time zone they worked in just by keeping track of when they replied. That leaves the",
-      "published": "2026-12-24 14:06:20",
-      "timestamp": 1798121180
-    },
-    {
-      "id": "87e228b7a826564011f7defd9dc01371de33490f",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-      "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-      "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle payloads, crafted model files, malformed SafeTensors objects, and probes for",
-      "published": "2026-12-24 09:24:19",
-      "timestamp": 1798104259
-    },
-    {
-      "id": "e0a3047068a72bb588554e3cdbf5da03d4e9509d",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-      "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-      "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vulnerability that could allow an attacker to gain access to protected information.",
-      "published": "2026-12-24 09:24:16",
-      "timestamp": 1798104256
-    },
-    {
-      "id": "ec85c69c8b4f7ae15485a75df53278ab6507f5b2",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-      "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-      "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server.",
-      "published": "2026-12-24 06:32:03",
-      "timestamp": 1798093923
-    },
-    {
-      "id": "4f3eed02e8fed4410ce398bff3d94c509c79ca2c",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-156441 (CVSS v3 score: 9.1) - A missing authentication for critical function",
-      "published": "2026-12-24 05:48:28",
-      "timestamp": 1798091308
     },
     {
       "id": "732a173b45a5e72103d31f0dbbf7b5ab500c1ad6",
