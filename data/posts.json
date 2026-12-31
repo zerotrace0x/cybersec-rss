@@ -1,6 +1,36 @@
 {
-  "generated_at": 1798664210,
+  "generated_at": 1798680382,
   "items": [
+    {
+      "id": "8d8d501a2139cf4ce31da77195ec273d7bc85230",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites. It was observed on December 3, 2026, between 6:59 to 7:31 p.m. UTC, when anonymous POST \"/api/",
+      "published": "2026-12-31 01:14:13",
+      "timestamp": 1798679653
+    },
+    {
+      "id": "aebb19ff7d1355e772e6654f968f9a509d521cd6",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+      "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+      "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]",
+      "published": "2026-12-30 22:47:28",
+      "timestamp": 1798670848
+    },
+    {
+      "id": "f02f330a5147c6cbe3fd3e60f9dd06e952d536ff",
+      "source": "Microsoft Security Blog",
+      "source_category": "Blue Team",
+      "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
+      "summary": "Building on our December 11 customer guidance and the new agentic defenses we introduced on December 21, this post shows how Microsoft Perception and Microsoft Defender apply to the threats Microsoft Threat Intelligence reported last week. The post Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks appeared first on Microsoft Security Blog.",
+      "published": "2026-12-30 21:00:00",
+      "timestamp": 1798664400
+    },
     {
       "id": "f8afe43da2636db3b84891917c8dce2aa8c6f91c",
       "source": "BleepingComputer",
@@ -300,16 +330,6 @@
       "summary": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
       "published": "2026-12-29 10:56:50",
       "timestamp": 1798541810
-    },
-    {
-      "id": "c2f84ca7158b6ec5451fab9e433af316fa06ac2d",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
-      "published": "2026-12-29 09:16:32",
-      "timestamp": 1798535792
     },
     {
       "id": "5d56106233d9c906ab04143bce4725665a296ba9",
@@ -692,16 +712,6 @@
       "timestamp": 1798064549
     },
     {
-      "id": "234c64a5855cce0cfd7be217e1a39762861252eb",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-      "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-      "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the median time to fix was 6.6 days across all",
-      "published": "2026-12-23 19:36:16",
-      "timestamp": 1798054576
-    },
-    {
       "id": "dc6b1d27697f19148d3ec224bdd09ff304f8b798",
       "source": "CISA Alerts",
       "source_category": "Blue Team",
@@ -870,16 +880,6 @@
       "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04",
       "published": "2026-12-15 12:00:00",
       "timestamp": 1797336000
-    },
-    {
-      "id": "4aacf69f862b53d92bc1f3b139ed42acd972fb25",
-      "source": "Microsoft Security Blog",
-      "source_category": "Blue Team",
-      "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
-      "summary": "Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender. The post Agentic offensive framework used in software supply chain attack affecting hundreds appeared first on Microsoft Security Blog.",
-      "published": "2026-12-14 18:45:07",
-      "timestamp": 1797273907
     },
     {
       "id": "24271b24e9cc565a95e95ffac278db3713a1d9b0",
