@@ -1,6 +1,46 @@
 {
-  "generated_at": 1798798955,
+  "generated_at": 1798830503,
   "items": [
+    {
+      "id": "09603da247a862394c691c0fbd5f8ff6cf7f6b44",
+      "source": "BleepingComputer",
+      "source_category": "General",
+      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+      "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
+      "published": "2027-01-01 13:31:39",
+      "timestamp": 1798810299
+    },
+    {
+      "id": "10012aac633fa1a2ac02e3832422d9debe60968a",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+      "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+      "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with the pace of new application updates and releases, infrastructure changes, and",
+      "published": "2027-01-01 11:30:00",
+      "timestamp": 1798803000
+    },
+    {
+      "id": "ff974fab4720c536f6a7cb13fbaf0948b4135e1c",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "ProjectDiscovery\u2019s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+      "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+      "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates. The cybersecurity company blamed the incident on an internal red team exercise and",
+      "published": "2027-01-01 11:20:28",
+      "timestamp": 1798802428
+    },
+    {
+      "id": "e3667fb6272aec72e7e00026e695cfb8c67a2126",
+      "source": "The Hacker News",
+      "source_category": "General",
+      "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+      "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+      "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud,\" the artificial",
+      "published": "2027-01-01 10:32:44",
+      "timestamp": 1798799564
+    },
     {
       "id": "f6e333a54b6beb878dc836af7a1224507bf2e19f",
       "source": "The Hacker News",
@@ -372,16 +412,6 @@
       "timestamp": 1798576605
     },
     {
-      "id": "d6e4b56c184ef4fb6a6acc08066815e0300fe6db",
-      "source": "BleepingComputer",
-      "source_category": "General",
-      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-      "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
-      "published": "2026-12-29 19:17:32",
-      "timestamp": 1798571852
-    },
-    {
       "id": "9defbf2a7d211c9bec326fce6c1bd08f6c506762",
       "source": "The Hacker News",
       "source_category": "General",
@@ -690,36 +720,6 @@
       "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,\" Censys researchers Andrew Northern and",
       "published": "2026-12-25 18:28:52",
       "timestamp": 1798223332
-    },
-    {
-      "id": "0bdf9a8cb414f996ec9445e5fd9a4a7dbebcd0b4",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-      "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected. \"Earlier this morning we detected a deposit processing bug that was exploited",
-      "published": "2026-12-25 17:19:21",
-      "timestamp": 1798219161
-    },
-    {
-      "id": "30aa00d3bf7e174f7e977734203347be195cdc92",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-      "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-      "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships. Updating the usual",
-      "published": "2026-12-25 15:53:47",
-      "timestamp": 1798214027
-    },
-    {
-      "id": "9d24e96728197a082abd7e8b5cee550a64137edc",
-      "source": "The Hacker News",
-      "source_category": "General",
-      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-      "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-      "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA",
-      "published": "2026-12-25 10:01:01",
-      "timestamp": 1798192861
     },
     {
       "id": "732a173b45a5e72103d31f0dbbf7b5ab500c1ad6",
